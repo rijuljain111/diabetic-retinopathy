@@ -1,0 +1,7 @@
+.venv/
+.cache/
+data/
+__pycache__/
+*.pyc
+.vercel/
+artifacts/resnet18.onnx.data

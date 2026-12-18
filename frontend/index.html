@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>RetinaScan AI — Diabetic Retinopathy Screening</title>
+  <link rel="stylesheet" href="/static/styles.css" />
+</head>
+<body>
+  <div class="bg-glow bg-glow-1"></div>
+  <div class="bg-glow bg-glow-2"></div>
+
+  <div class="shell">
+    <header class="topbar">
+      <div class="brand">
+        <div class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+            <path d="M2 12s3.8-6.5 10-6.5S22 12 22 12s-3.8 6.5-10 6.5S2 12 2 12Z" />
+            <circle cx="12" cy="12" r="3.2" />
+          </svg>
+        </div>
+        <div>
+          <h1>RetinaScan AI</h1>
+          <p class="subtitle">Diabetic Retinopathy Screening · ResNet18 + Logistic Regression (No Database)</p>
+        </div>
+      </div>
+
+      <div class="metrics-strip" id="metricsStrip">
+        <div class="metric-pill status-pill" id="healthStatus">
+          <span class="dot"></span>
+          <span>Connecting to backend…</span>
+        </div>
+        <div class="metric-pill">
+          <span class="metric-label">Split</span>
+          <strong id="splitStat">80% / 20%</strong>
+        </div>
+        <div class="metric-pill">
+          <span class="metric-label">20% Test Acc</span>
+          <strong id="accStat">—</strong>
+        </div>
+        <div class="metric-pill">
+          <span class="metric-label">ROC-AUC</span>
+          <strong id="aucStat">—</strong>
+        </div>
+      </div>
+    </header>
+
+    <main class="workspace">
+      <!-- Left Column: Input & Sample Browser -->
+      <section class="panel input-panel">
+        <div class="panel-header">
+          <div>
+            <h2>1. Provide an Eye Scan</h2>
+            <p class="panel-desc">Upload your own retinal photo or pick an unseen image from the 20% test set.</p>
+          </div>
+        </div>
+
+        <div class="dropzone" id="dropzone" tabindex="0" role="button" aria-label="Upload eye photo">
+          <input type="file" id="fileInput" accept="image/png,image/jpeg,image/webp,image/bmp" hidden />
+          <div class="dropzone-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+              <path d="M12 16V4m0 0-4 4m4-4 4 4" stroke-linecap="round" stroke-linejoin="round" />
+              <path d="M4 16v2a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-2" stroke-linecap="round" />
+            </svg>
+          </div>
+          <p class="dropzone-title">Drop an eye photo here or <span>browse files</span></p>
+          <p class="dropzone-hint">Supports PNG, JPG, JPEG, WEBP, BMP · Analyzed live in memory</p>
+        </div>
+
+        <div class="preview-card hidden" id="previewCard">
+          <div class="preview-img-wrap">
+            <img id="previewImg" alt="Selected eye scan preview" />
+          </div>
+          <div class="preview-meta">
+            <div class="preview-title-row">
+              <span class="source-badge" id="previewSource">Uploaded Photo</span>
+              <span class="dim-badge" id="previewDims">—</span>
+            </div>
+            <p class="preview-filename" id="previewFilename">—</p>
+            <button class="btn-primary" id="reanalyzeBtn" type="button">Re-run Analysis</button>
+          </div>
+        </div>
+
+        <div class="samples-section">
+          <div class="samples-header">
+            <div>
+              <h3>Test with Unseen 20% Split</h3>
+              <p class="panel-desc" id="unseenCountText">733 test images never seen during training</p>
+            </div>
+            <button class="btn-secondary" id="shuffleBtn" type="button">Shuffle</button>
+          </div>
+
+          <div class="filter-pills" id="stageFilters">
+            <button class="filter-pill active" data-stage="all" type="button">All</button>
+            <button class="filter-pill" data-stage="No_DR" type="button">No DR</button>
+            <button class="filter-pill" data-stage="Mild" type="button">Mild</button>
+            <button class="filter-pill" data-stage="Moderate" type="button">Moderate</button>
+            <button class="filter-pill" data-stage="Severe" type="button">Severe</button>
+            <button class="filter-pill" data-stage="Proliferate_DR" type="button">Proliferative</button>
+          </div>
+
+          <div class="samples-grid" id="samplesGrid">
+            <div class="samples-loading">Loading unseen 20% test images…</div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Right Column: Interactive Results -->
+      <section class="panel result-panel">
+        <div class="panel-header">
+          <div>
+            <h2>2. Interactive Analysis</h2>
+            <p class="panel-desc">Real-time binary screening and 5-stage severity probabilities.</p>
+          </div>
+          <span class="latency-badge hidden" id="latencyBadge">— ms</span>
+        </div>
+
+        <div class="empty-state" id="emptyState">
+          <div class="empty-orb"></div>
+          <h3>Ready to Scan</h3>
+          <p>
+            Upload a retinal eye image on the left—or click any image in the <strong>Unseen 20% Split</strong> gallery—to view an interactive diagnosis, confidence score, and 5-stage breakdown.
+          </p>
+        </div>
+
+        <div class="loading-state hidden" id="loadingState">
+          <div class="spinner"></div>
+          <p>Extracting ResNet18 features and evaluating scan…</p>
+        </div>
+
+        <div class="error-banner hidden" id="errorBanner"></div>
+
+        <div class="result-content hidden" id="resultContent">
+          <div class="verdict-banner" id="verdictBanner">
+            <div class="verdict-left">
+              <span class="risk-pill" id="riskPill">—</span>
+              <h3 id="verdictTitle">—</h3>
+              <p id="verdictHeadline">—</p>
+            </div>
+            <div class="confidence-ring-wrap">
+              <svg class="confidence-ring" viewBox="0 0 100 100">
+                <circle class="ring-bg" cx="50" cy="50" r="42" />
+                <circle class="ring-fg" id="ringProgress" cx="50" cy="50" r="42" />
+              </svg>
+              <div class="ring-label">
+                <strong id="confidencePct">0%</strong>
+                <span>Confidence</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="ground-truth-card hidden" id="groundTruthCard">
+            <div>
+              <span class="gt-label">Actual 20% Test Label</span>
+              <strong id="gtActualText">—</strong>
+            </div>
+            <span class="gt-match-badge" id="gtMatchBadge">—</span>
+          </div>
+
+          <div class="breakdown-card">
+            <div class="card-title-row">
+              <h4>Binary Screening Probability</h4>
+              <span class="muted-note">Threshold: 50%</span>
+            </div>
+            <div class="binary-bars">
+              <div class="bar-row">
+                <div class="bar-label-row">
+                  <span>No Diabetic Retinopathy</span>
+                  <strong id="probNoDr">0%</strong>
+                </div>
+                <div class="bar-track">
+                  <div class="bar-fill safe" id="barNoDr"></div>
+                </div>
+              </div>
+              <div class="bar-row">
+                <div class="bar-label-row">
+                  <span>Diabetic Retinopathy</span>
+                  <strong id="probDr">0%</strong>
+                </div>
+                <div class="bar-track">
+                  <div class="bar-fill warn" id="barDr"></div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="breakdown-card">
+            <div class="card-title-row">
+              <h4>5-Stage Severity Breakdown</h4>
+              <span class="stage-chip" id="topStageChip">Est. Stage: —</span>
+            </div>
+            <div class="stage-bars" id="stageBars"></div>
+          </div>
+
+          <div class="guidance-card">
+            <h4>Interpretation &amp; Notes</h4>
+            <p id="guidanceSummary">—</p>
+            <p class="disclaimer">
+              Educational ML demo trained on clinical retinal fundus photographs (back of the eye), not standard smartphone eye selfies. Not a substitute for an ophthalmologist's diagnosis.
+            </p>
+          </div>
+        </div>
+
+        <div class="history-section hidden" id="historySection">
+          <div class="history-header">
+            <h4>Session Scans (In-Memory)</h4>
+            <button class="btn-link" id="clearHistoryBtn" type="button">Clear</button>
+          </div>
+          <div class="history-strip" id="historyStrip"></div>
+        </div>
+      </section>
+    </main>
+  </div>
+
+  <script src="/static/app.js"></script>
+</body>
+</html>

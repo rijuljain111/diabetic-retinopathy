@@ -1,0 +1,734 @@
+image_path,actual_binary,actual_stage,predicted_binary,predicted_dr_prob
+"D:\Coding\diabetic-retinopathy\data\colored_images\No_DR\6fe67fd7f5d1.png",No Diabetic Retinopathy,No_DR,No Diabetic Retinopathy,0.0156
+"D:\Coding\diabetic-retinopathy\data\colored_images\No_DR\ef8c39eb9157.png",No Diabetic Retinopathy,No_DR,No Diabetic Retinopathy,0.0004
+"D:\Coding\diabetic-retinopathy\data\colored_images\Proliferate_DR\61bbc11fe503.png",Diabetic Retinopathy,Proliferate_DR,Diabetic Retinopathy,1.0000
+"D:\Coding\diabetic-retinopathy\data\colored_images\No_DR\60edda7b4871.png",No Diabetic Retinopathy,No_DR,No Diabetic Retinopathy,0.0000
+"D:\Coding\diabetic-retinopathy\data\colored_images\No_DR\d30d079e6f9a.png",No Diabetic Retinopathy,No_DR,No Diabetic Retinopathy,0.0010
+"D:\Coding\diabetic-retinopathy\data\colored_images\No_DR\d57d1be1bbd1.png",No Diabetic Retinopathy,No_DR,No Diabetic Retinopathy,0.0044
+"D:\Coding\diabetic-retinopathy\data\colored_images\Moderate\44855f666225.png",Diabetic Retinopathy,Moderate,Diabetic Retinopathy,1.0000
+"D:\Coding\diabetic-retinopathy\data\colored_images\Severe\7b29e3783919.png",Diabetic Retinopathy,Severe,Diabetic Retinopathy,1.0000
+"D:\Coding\diabetic-retinopathy\data\colored_images\Moderate\1594ca6c30d3.png",Diabetic Retinopathy,Moderate,Diabetic Retinopathy,1.0000
+"D:\Coding\diabetic-retinopathy\data\colored_images\Mild\eba3acc42197.png",Diabetic Retinopathy,Mild,Diabetic Retinopathy,1.0000
+"D:\Coding\diabetic-retinopathy\data\colored_images\No_DR\e1dc02a3dc2a.png",No Diabetic Retinopathy,No_DR,No Diabetic Retinopathy,0.0000
+"D:\Coding\diabetic-retinopathy\data\colored_images\No_DR\82d364726a58.png",No Diabetic Retinopathy,No_DR,No Diabetic Retinopathy,0.0000
+"D:\Coding\diabetic-retinopathy\data\colored_images\No_DR\90a786abe58e.png",No Diabetic Retinopathy,No_DR,No Diabetic Retinopathy,0.0002
+"D:\Coding\diabetic-retinopathy\data\colored_images\Mild\259d30f693b6.png",Diabetic Retinopathy,Mild,No Diabetic Retinopathy,0.0328
+"D:\Coding\diabetic-retinopathy\data\colored_images\No_DR\7d0a871c45db.png",No Diabetic Retinopathy,No_DR,No Diabetic Retinopathy,0.0000
+"D:\Coding\diabetic-retinopathy\data\colored_images\No_DR\eda29a9d78f3.png",No Diabetic Retinopathy,No_DR,No Diabetic Retinopathy,0.0001
+"D:\Coding\diabetic-retinopathy\data\colored_images\No_DR\6653ad026901.png",No Diabetic Retinopathy,No_DR,No Diabetic Retinopathy,0.0718
+"D:\Coding\diabetic-retinopathy\data\colored_images\No_DR\9519a590985d.png",No Diabetic Retinopathy,No_DR,No Diabetic Retinopathy,0.0568
+"D:\Coding\diabetic-retinopathy\data\colored_images\No_DR\1e7ccd4a1c87.png",No Diabetic Retinopathy,No_DR,No Diabetic Retinopathy,0.0036
+"D:\Coding\diabetic-retinopathy\data\colored_images\No_DR\633fe9dbaf39.png",No Diabetic Retinopathy,No_DR,No Diabetic Retinopathy,0.0004
+"D:\Coding\diabetic-retinopathy\data\colored_images\No_DR\c24bcf7a1bc4.png",No Diabetic Retinopathy,No_DR,No Diabetic Retinopathy,0.0000
+"D:\Coding\diabetic-retinopathy\data\colored_images\Mild\82ac8463fadd.png",Diabetic Retinopathy,Mild,No Diabetic Retinopathy,0.0121
+"D:\Coding\diabetic-retinopathy\data\colored_images\No_DR\3178559fbf57.png",No Diabetic Retinopathy,No_DR,No Diabetic Retinopathy,0.0000
+"D:\Coding\diabetic-retinopathy\data\colored_images\No_DR\e12f9f19d1be.png",No Diabetic Retinopathy,No_DR,No Diabetic Retinopathy,0.0001
+"D:\Coding\diabetic-retinopathy\data\colored_images\No_DR\0a74c92e287c.png",No Diabetic Retinopathy,No_DR,No Diabetic Retinopathy,0.0000
+"D:\Coding\diabetic-retinopathy\data\colored_images\No_DR\d838d5b9f571.png",No Diabetic Retinopathy,No_DR,No Diabetic Retinopathy,0.1130
+"D:\Coding\diabetic-retinopathy\data\colored_images\Severe\51da6aebba8f.png",Diabetic Retinopathy,Severe,Diabetic Retinopathy,1.0000
+"D:\Coding\diabetic-retinopathy\data\colored_images\Moderate\ea588d1e5d96.png",Diabetic Retinopathy,Moderate,Diabetic Retinopathy,1.0000
+"D:\Coding\diabetic-retinopathy\data\colored_images\No_DR\902dc5a91a3f.png",No Diabetic Retinopathy,No_DR,No Diabetic Retinopathy,0.0027
+"D:\Coding\diabetic-retinopathy\data\colored_images\Mild\4da2961e62fe.png",Diabetic Retinopathy,Mild,Diabetic Retinopathy,0.9996
+"D:\Coding\diabetic-retinopathy\data\colored_images\Severe\05cd0178ccfe.png",Diabetic Retinopathy,Severe,Diabetic Retinopathy,1.0000
+"D:\Coding\diabetic-retinopathy\data\colored_images\Severe\7a6e384a0846.png",Diabetic Retinopathy,Severe,Diabetic Retinopathy,0.6622
+"D:\Coding\diabetic-retinopathy\data\colored_images\Mild\51131b48f9d4.png",Diabetic Retinopathy,Mild,Diabetic Retinopathy,0.9997
+"D:\Coding\diabetic-retinopathy\data\colored_images\Moderate\61ac9b0dc6b9.png",Diabetic Retinopathy,Moderate,Diabetic Retinopathy,1.0000
+"D:\Coding\diabetic-retinopathy\data\colored_images\Moderate\282bc792d23a.png",Diabetic Retinopathy,Moderate,Diabetic Retinopathy,0.7554
+"D:\Coding\diabetic-retinopathy\data\colored_images\No_DR\7fe7309d0b4f.png",No Diabetic Retinopathy,No_DR,No Diabetic Retinopathy,0.0042
+"D:\Coding\diabetic-retinopathy\data\colored_images\No_DR\1d37f1c8b6d8.png",No Diabetic Retinopathy,No_DR,No Diabetic Retinopathy,0.0001
+"D:\Coding\diabetic-retinopathy\data\colored_images\No_DR\b67ae80f7eba.png",No Diabetic Retinopathy,No_DR,No Diabetic Retinopathy,0.0014
+"D:\Coding\diabetic-retinopathy\data\colored_images\Moderate\437cbec4a3f8.png",Diabetic Retinopathy,Moderate,Diabetic Retinopathy,1.0000
+"D:\Coding\diabetic-retinopathy\data\colored_images\No_DR\da9574d35b82.png",No Diabetic Retinopathy,No_DR,No Diabetic Retinopathy,0.1283
+"D:\Coding\diabetic-retinopathy\data\colored_images\Proliferate_DR\034cb07a550f.png",Diabetic Retinopathy,Proliferate_DR,Diabetic Retinopathy,1.0000
+"D:\Coding\diabetic-retinopathy\data\colored_images\No_DR\67ed8cc78b97.png",No Diabetic Retinopathy,No_DR,No Diabetic Retinopathy,0.0000
+"D:\Coding\diabetic-retinopathy\data\colored_images\Mild\5efa24b03d5e.png",Diabetic Retinopathy,Mild,Diabetic Retinopathy,1.0000
+"D:\Coding\diabetic-retinopathy\data\colored_images\No_DR\f361060eda3e.png",No Diabetic Retinopathy,No_DR,No Diabetic Retinopathy,0.0044
+"D:\Coding\diabetic-retinopathy\data\colored_images\Severe\c0a0828e01b4.png",Diabetic Retinopathy,Severe,Diabetic Retinopathy,1.0000
+"D:\Coding\diabetic-retinopathy\data\colored_images\Mild\c739ff9580d3.png",Diabetic Retinopathy,Mild,Diabetic Retinopathy,1.0000
+"D:\Coding\diabetic-retinopathy\data\colored_images\Mild\5b068765e846.png",Diabetic Retinopathy,Mild,Diabetic Retinopathy,0.8962
+"D:\Coding\diabetic-retinopathy\data\colored_images\Moderate\308f7fce6f0d.png",Diabetic Retinopathy,Moderate,Diabetic Retinopathy,1.0000
+"D:\Coding\diabetic-retinopathy\data\colored_images\No_DR\959bb2d01091.png",No Diabetic Retinopathy,No_DR,No Diabetic Retinopathy,0.0000
+"D:\Coding\diabetic-retinopathy\data\colored_images\Moderate\ceaa5803d780.png",Diabetic Retinopathy,Moderate,Diabetic Retinopathy,1.0000
+"D:\Coding\diabetic-retinopathy\data\colored_images\No_DR\2cacdb0dffae.png",No Diabetic Retinopathy,No_DR,No Diabetic Retinopathy,0.0006
+"D:\Coding\diabetic-retinopathy\data\colored_images\Moderate\c87493ed320c.png",Diabetic Retinopathy,Moderate,Diabetic Retinopathy,1.0000
+"D:\Coding\diabetic-retinopathy\data\colored_images\Moderate\92d8a7c8e718.png",Diabetic Retinopathy,Moderate,Diabetic Retinopathy,1.0000
+"D:\Coding\diabetic-retinopathy\data\colored_images\Moderate\8446826853d0.png",Diabetic Retinopathy,Moderate,Diabetic Retinopathy,0.9999
+"D:\Coding\diabetic-retinopathy\data\colored_images\No_DR\99c626e58464.png",No Diabetic Retinopathy,No_DR,No Diabetic Retinopathy,0.0000
+"D:\Coding\diabetic-retinopathy\data\colored_images\No_DR\cf8f1bc7a215.png",No Diabetic Retinopathy,No_DR,No Diabetic Retinopathy,0.0001
+"D:\Coding\diabetic-retinopathy\data\colored_images\Moderate\7102f29e052e.png",Diabetic Retinopathy,Moderate,Diabetic Retinopathy,1.0000
+"D:\Coding\diabetic-retinopathy\data\colored_images\No_DR\5321ab64f9ea.png",No Diabetic Retinopathy,No_DR,No Diabetic Retinopathy,0.0270
+"D:\Coding\diabetic-retinopathy\data\colored_images\Moderate\4a44cc840ebe.png",Diabetic Retinopathy,Moderate,Diabetic Retinopathy,1.0000
+"D:\Coding\diabetic-retinopathy\data\colored_images\Proliferate_DR\2017cd92c63d.png",Diabetic Retinopathy,Proliferate_DR,Diabetic Retinopathy,1.0000
+"D:\Coding\diabetic-retinopathy\data\colored_images\No_DR\1f15ca672675.png",No Diabetic Retinopathy,No_DR,No Diabetic Retinopathy,0.0000
+"D:\Coding\diabetic-retinopathy\data\colored_images\No_DR\d9ad2a0ec026.png",No Diabetic Retinopathy,No_DR,No Diabetic Retinopathy,0.0070
+"D:\Coding\diabetic-retinopathy\data\colored_images\Mild\b1197f2cc9b3.png",Diabetic Retinopathy,Mild,Diabetic Retinopathy,0.9891
+"D:\Coding\diabetic-retinopathy\data\colored_images\No_DR\f90f8931a9bc.png",No Diabetic Retinopathy,No_DR,No Diabetic Retinopathy,0.0002
+"D:\Coding\diabetic-retinopathy\data\colored_images\Proliferate_DR\4462fba1d2a1.png",Diabetic Retinopathy,Proliferate_DR,Diabetic Retinopathy,1.0000
+"D:\Coding\diabetic-retinopathy\data\colored_images\Mild\f6f7dba7104d.png",Diabetic Retinopathy,Mild,Diabetic Retinopathy,1.0000
+"D:\Coding\diabetic-retinopathy\data\colored_images\No_DR\780be525036d.png",No Diabetic Retinopathy,No_DR,No Diabetic Retinopathy,0.0012
+"D:\Coding\diabetic-retinopathy\data\colored_images\Moderate\47b756014447.png",Diabetic Retinopathy,Moderate,Diabetic Retinopathy,1.0000
+"D:\Coding\diabetic-retinopathy\data\colored_images\Moderate\a2d349f567a6.png",Diabetic Retinopathy,Moderate,Diabetic Retinopathy,0.9362
+"D:\Coding\diabetic-retinopathy\data\colored_images\No_DR\d99b0f7dd9b9.png",No Diabetic Retinopathy,No_DR,No Diabetic Retinopathy,0.0000
+"D:\Coding\diabetic-retinopathy\data\colored_images\No_DR\0182152c50de.png",No Diabetic Retinopathy,No_DR,No Diabetic Retinopathy,0.0000
+"D:\Coding\diabetic-retinopathy\data\colored_images\Moderate\4b5ffea77373.png",Diabetic Retinopathy,Moderate,Diabetic Retinopathy,1.0000
+"D:\Coding\diabetic-retinopathy\data\colored_images\No_DR\a76132e79688.png",No Diabetic Retinopathy,No_DR,No Diabetic Retinopathy,0.0009
+"D:\Coding\diabetic-retinopathy\data\colored_images\No_DR\ecad6845f630.png",No Diabetic Retinopathy,No_DR,Diabetic Retinopathy,0.5587
+"D:\Coding\diabetic-retinopathy\data\colored_images\Proliferate_DR\25d069089c5e.png",Diabetic Retinopathy,Proliferate_DR,Diabetic Retinopathy,1.0000
+"D:\Coding\diabetic-retinopathy\data\colored_images\Moderate\453d553b0a94.png",Diabetic Retinopathy,Moderate,Diabetic Retinopathy,0.9281
+"D:\Coding\diabetic-retinopathy\data\colored_images\No_DR\9ae54843c69a.png",No Diabetic Retinopathy,No_DR,No Diabetic Retinopathy,0.0001
+"D:\Coding\diabetic-retinopathy\data\colored_images\Moderate\df8365d6ac33.png",Diabetic Retinopathy,Moderate,Diabetic Retinopathy,1.0000
+"D:\Coding\diabetic-retinopathy\data\colored_images\Moderate\6b869f37cdf3.png",Diabetic Retinopathy,Moderate,Diabetic Retinopathy,0.9720
+"D:\Coding\diabetic-retinopathy\data\colored_images\No_DR\ae49cc60f251.png",No Diabetic Retinopathy,No_DR,No Diabetic Retinopathy,0.0005
+"D:\Coding\diabetic-retinopathy\data\colored_images\Mild\af133a85ea0c.png",Diabetic Retinopathy,Mild,Diabetic Retinopathy,1.0000
+"D:\Coding\diabetic-retinopathy\data\colored_images\Moderate\54bbe3da103e.png",Diabetic Retinopathy,Moderate,Diabetic Retinopathy,0.9998
+"D:\Coding\diabetic-retinopathy\data\colored_images\Mild\545df1bbcd61.png",Diabetic Retinopathy,Mild,No Diabetic Retinopathy,0.0013
+"D:\Coding\diabetic-retinopathy\data\colored_images\Moderate\302bcdb635ff.png",Diabetic Retinopathy,Moderate,Diabetic Retinopathy,1.0000
+"D:\Coding\diabetic-retinopathy\data\colored_images\Moderate\a790a3b36390.png",Diabetic Retinopathy,Moderate,Diabetic Retinopathy,0.9999
+"D:\Coding\diabetic-retinopathy\data\colored_images\Moderate\807135cbc438.png",Diabetic Retinopathy,Moderate,Diabetic Retinopathy,0.9999
+"D:\Coding\diabetic-retinopathy\data\colored_images\Proliferate_DR\875a2fc5fe23.png",Diabetic Retinopathy,Proliferate_DR,Diabetic Retinopathy,0.9982
+"D:\Coding\diabetic-retinopathy\data\colored_images\Moderate\ffa47f6a7bf4.png",Diabetic Retinopathy,Moderate,Diabetic Retinopathy,1.0000
+"D:\Coding\diabetic-retinopathy\data\colored_images\No_DR\a627eb8c08c5.png",No Diabetic Retinopathy,No_DR,No Diabetic Retinopathy,0.0003
+"D:\Coding\diabetic-retinopathy\data\colored_images\Severe\4b618537d52f.png",Diabetic Retinopathy,Severe,Diabetic Retinopathy,1.0000
+"D:\Coding\diabetic-retinopathy\data\colored_images\Moderate\d91273efb92a.png",Diabetic Retinopathy,Moderate,Diabetic Retinopathy,1.0000
+"D:\Coding\diabetic-retinopathy\data\colored_images\No_DR\a6b6d27c1b32.png",No Diabetic Retinopathy,No_DR,No Diabetic Retinopathy,0.0003
+"D:\Coding\diabetic-retinopathy\data\colored_images\Severe\788ddb0b70b7.png",Diabetic Retinopathy,Severe,Diabetic Retinopathy,1.0000
+"D:\Coding\diabetic-retinopathy\data\colored_images\Moderate\9d74428188bb.png",Diabetic Retinopathy,Moderate,Diabetic Retinopathy,0.9988
+"D:\Coding\diabetic-retinopathy\data\colored_images\No_DR\2a7373eeb352.png",No Diabetic Retinopathy,No_DR,No Diabetic Retinopathy,0.1571
+"D:\Coding\diabetic-retinopathy\data\colored_images\Moderate\668e853258cd.png",Diabetic Retinopathy,Moderate,Diabetic Retinopathy,0.9750
+"D:\Coding\diabetic-retinopathy\data\colored_images\Moderate\9e5ec293267c.png",Diabetic Retinopathy,Moderate,Diabetic Retinopathy,1.0000
+"D:\Coding\diabetic-retinopathy\data\colored_images\Moderate\b82d5f1f1145.png",Diabetic Retinopathy,Moderate,Diabetic Retinopathy,1.0000
+"D:\Coding\diabetic-retinopathy\data\colored_images\Mild\8a25a080f28f.png",Diabetic Retinopathy,Mild,Diabetic Retinopathy,0.9994
+"D:\Coding\diabetic-retinopathy\data\colored_images\Moderate\36a1e3c780a0.png",Diabetic Retinopathy,Moderate,Diabetic Retinopathy,1.0000
+"D:\Coding\diabetic-retinopathy\data\colored_images\No_DR\ceb32a193eff.png",No Diabetic Retinopathy,No_DR,No Diabetic Retinopathy,0.0010
+"D:\Coding\diabetic-retinopathy\data\colored_images\Moderate\236f56771ec6.png",Diabetic Retinopathy,Moderate,Diabetic Retinopathy,1.0000
+"D:\Coding\diabetic-retinopathy\data\colored_images\Severe\31616ff6b53b.png",Diabetic Retinopathy,Severe,Diabetic Retinopathy,1.0000
+"D:\Coding\diabetic-retinopathy\data\colored_images\Mild\d06ccd0cf4b8.png",Diabetic Retinopathy,Mild,Diabetic Retinopathy,0.6864
+"D:\Coding\diabetic-retinopathy\data\colored_images\No_DR\e01b7bac822b.png",No Diabetic Retinopathy,No_DR,No Diabetic Retinopathy,0.0434
+"D:\Coding\diabetic-retinopathy\data\colored_images\Moderate\1a1b4b2450ca.png",Diabetic Retinopathy,Moderate,Diabetic Retinopathy,0.9999
+"D:\Coding\diabetic-retinopathy\data\colored_images\No_DR\63c7b0265775.png",No Diabetic Retinopathy,No_DR,No Diabetic Retinopathy,0.0000
+"D:\Coding\diabetic-retinopathy\data\colored_images\Moderate\d994203deb64.png",Diabetic Retinopathy,Moderate,Diabetic Retinopathy,1.0000
+"D:\Coding\diabetic-retinopathy\data\colored_images\No_DR\3fd45879afe6.png",No Diabetic Retinopathy,No_DR,No Diabetic Retinopathy,0.0000
+"D:\Coding\diabetic-retinopathy\data\colored_images\Proliferate_DR\d1a24527a15d.png",Diabetic Retinopathy,Proliferate_DR,Diabetic Retinopathy,0.6611
+"D:\Coding\diabetic-retinopathy\data\colored_images\Mild\5b804948e35f.png",Diabetic Retinopathy,Mild,No Diabetic Retinopathy,0.0842
+"D:\Coding\diabetic-retinopathy\data\colored_images\No_DR\d9c9b9786da3.png",No Diabetic Retinopathy,No_DR,No Diabetic Retinopathy,0.0022
+"D:\Coding\diabetic-retinopathy\data\colored_images\No_DR\3486f7096276.png",No Diabetic Retinopathy,No_DR,No Diabetic Retinopathy,0.0236
+"D:\Coding\diabetic-retinopathy\data\colored_images\No_DR\c3789c1dab96.png",No Diabetic Retinopathy,No_DR,No Diabetic Retinopathy,0.0024
+"D:\Coding\diabetic-retinopathy\data\colored_images\No_DR\cadde4030858.png",No Diabetic Retinopathy,No_DR,No Diabetic Retinopathy,0.0000
+"D:\Coding\diabetic-retinopathy\data\colored_images\No_DR\1d0b93317aa8.png",No Diabetic Retinopathy,No_DR,No Diabetic Retinopathy,0.0000
+"D:\Coding\diabetic-retinopathy\data\colored_images\No_DR\991a0b7a8c87.png",No Diabetic Retinopathy,No_DR,No Diabetic Retinopathy,0.1502
+"D:\Coding\diabetic-retinopathy\data\colored_images\Moderate\40140a925c43.png",Diabetic Retinopathy,Moderate,Diabetic Retinopathy,1.0000
+"D:\Coding\diabetic-retinopathy\data\colored_images\Moderate\a150ff5dfe07.png",Diabetic Retinopathy,Moderate,Diabetic Retinopathy,0.9999
+"D:\Coding\diabetic-retinopathy\data\colored_images\Mild\84a72e15b23c.png",Diabetic Retinopathy,Mild,Diabetic Retinopathy,1.0000
+"D:\Coding\diabetic-retinopathy\data\colored_images\Moderate\9ad92f1c1542.png",Diabetic Retinopathy,Moderate,Diabetic Retinopathy,1.0000
+"D:\Coding\diabetic-retinopathy\data\colored_images\Proliferate_DR\789434d095d1.png",Diabetic Retinopathy,Proliferate_DR,Diabetic Retinopathy,0.9999
+"D:\Coding\diabetic-retinopathy\data\colored_images\No_DR\15c24478ac72.png",No Diabetic Retinopathy,No_DR,No Diabetic Retinopathy,0.0005
+"D:\Coding\diabetic-retinopathy\data\colored_images\Proliferate_DR\ee1ec90b980f.png",Diabetic Retinopathy,Proliferate_DR,Diabetic Retinopathy,1.0000
+"D:\Coding\diabetic-retinopathy\data\colored_images\No_DR\840a06a9c690.png",No Diabetic Retinopathy,No_DR,No Diabetic Retinopathy,0.0330
+"D:\Coding\diabetic-retinopathy\data\colored_images\Proliferate_DR\b55d2ddb3e75.png",Diabetic Retinopathy,Proliferate_DR,Diabetic Retinopathy,1.0000
+"D:\Coding\diabetic-retinopathy\data\colored_images\No_DR\876deb29f000.png",No Diabetic Retinopathy,No_DR,No Diabetic Retinopathy,0.0000
+"D:\Coding\diabetic-retinopathy\data\colored_images\No_DR\0d9a9896f801.png",No Diabetic Retinopathy,No_DR,No Diabetic Retinopathy,0.0298
+"D:\Coding\diabetic-retinopathy\data\colored_images\No_DR\b086c7cd3868.png",No Diabetic Retinopathy,No_DR,No Diabetic Retinopathy,0.2490
+"D:\Coding\diabetic-retinopathy\data\colored_images\Moderate\40527a5e95dd.png",Diabetic Retinopathy,Moderate,Diabetic Retinopathy,1.0000
+"D:\Coding\diabetic-retinopathy\data\colored_images\Proliferate_DR\7b211d8bd249.png",Diabetic Retinopathy,Proliferate_DR,Diabetic Retinopathy,0.9139
+"D:\Coding\diabetic-retinopathy\data\colored_images\Moderate\9faad91b6578.png",Diabetic Retinopathy,Moderate,Diabetic Retinopathy,0.9999
+"D:\Coding\diabetic-retinopathy\data\colored_images\No_DR\2b2f5a0f880d.png",No Diabetic Retinopathy,No_DR,No Diabetic Retinopathy,0.0000
+"D:\Coding\diabetic-retinopathy\data\colored_images\No_DR\f233638e0e90.png",No Diabetic Retinopathy,No_DR,No Diabetic Retinopathy,0.0822
+"D:\Coding\diabetic-retinopathy\data\colored_images\Mild\07929d32b5b3.png",Diabetic Retinopathy,Mild,Diabetic Retinopathy,0.9993
+"D:\Coding\diabetic-retinopathy\data\colored_images\No_DR\8d9516ea3587.png",No Diabetic Retinopathy,No_DR,No Diabetic Retinopathy,0.0001
+"D:\Coding\diabetic-retinopathy\data\colored_images\No_DR\461fa5292fda.png",No Diabetic Retinopathy,No_DR,No Diabetic Retinopathy,0.0023
+"D:\Coding\diabetic-retinopathy\data\colored_images\No_DR\31360e44ac64.png",No Diabetic Retinopathy,No_DR,Diabetic Retinopathy,0.9541
+"D:\Coding\diabetic-retinopathy\data\colored_images\No_DR\ce8d2efd9d4f.png",No Diabetic Retinopathy,No_DR,No Diabetic Retinopathy,0.0047
+"D:\Coding\diabetic-retinopathy\data\colored_images\Mild\d801c0a66738.png",Diabetic Retinopathy,Mild,Diabetic Retinopathy,1.0000
+"D:\Coding\diabetic-retinopathy\data\colored_images\Severe\f092febbf5c0.png",Diabetic Retinopathy,Severe,Diabetic Retinopathy,1.0000
+"D:\Coding\diabetic-retinopathy\data\colored_images\No_DR\3ac92ac3d65a.png",No Diabetic Retinopathy,No_DR,No Diabetic Retinopathy,0.0008
+"D:\Coding\diabetic-retinopathy\data\colored_images\No_DR\13c191b59ed0.png",No Diabetic Retinopathy,No_DR,No Diabetic Retinopathy,0.0003
+"D:\Coding\diabetic-retinopathy\data\colored_images\No_DR\b5204c0decc7.png",No Diabetic Retinopathy,No_DR,No Diabetic Retinopathy,0.0001
+"D:\Coding\diabetic-retinopathy\data\colored_images\Moderate\c9f0dc2c8b43.png",Diabetic Retinopathy,Moderate,Diabetic Retinopathy,1.0000
+"D:\Coding\diabetic-retinopathy\data\colored_images\Mild\73881f55a3ec.png",Diabetic Retinopathy,Mild,Diabetic Retinopathy,0.5454
+"D:\Coding\diabetic-retinopathy\data\colored_images\No_DR\150fc7127582.png",No Diabetic Retinopathy,No_DR,No Diabetic Retinopathy,0.0023
+"D:\Coding\diabetic-retinopathy\data\colored_images\Moderate\224bb938e2dd.png",Diabetic Retinopathy,Moderate,Diabetic Retinopathy,0.9891
+"D:\Coding\diabetic-retinopathy\data\colored_images\Moderate\6b7cf869622a.png",Diabetic Retinopathy,Moderate,No Diabetic Retinopathy,0.0204
+"D:\Coding\diabetic-retinopathy\data\colored_images\No_DR\f9d52509c571.png",No Diabetic Retinopathy,No_DR,No Diabetic Retinopathy,0.0001
+"D:\Coding\diabetic-retinopathy\data\colored_images\Mild\c9485c38fdd5.png",Diabetic Retinopathy,Mild,Diabetic Retinopathy,1.0000
+"D:\Coding\diabetic-retinopathy\data\colored_images\Moderate\b9127e38d9b9.png",Diabetic Retinopathy,Moderate,Diabetic Retinopathy,1.0000
+"D:\Coding\diabetic-retinopathy\data\colored_images\Moderate\1d14dd912671.png",Diabetic Retinopathy,Moderate,Diabetic Retinopathy,1.0000
+"D:\Coding\diabetic-retinopathy\data\colored_images\Moderate\959dc602febc.png",Diabetic Retinopathy,Moderate,Diabetic Retinopathy,1.0000
+"D:\Coding\diabetic-retinopathy\data\colored_images\Moderate\879744b9dc65.png",Diabetic Retinopathy,Moderate,Diabetic Retinopathy,1.0000
+"D:\Coding\diabetic-retinopathy\data\colored_images\No_DR\895fe2bfc5b6.png",No Diabetic Retinopathy,No_DR,No Diabetic Retinopathy,0.0405
+"D:\Coding\diabetic-retinopathy\data\colored_images\No_DR\9f1b14dfa14c.png",No Diabetic Retinopathy,No_DR,No Diabetic Retinopathy,0.0013
+"D:\Coding\diabetic-retinopathy\data\colored_images\No_DR\69f43381317b.png",No Diabetic Retinopathy,No_DR,No Diabetic Retinopathy,0.0000
+"D:\Coding\diabetic-retinopathy\data\colored_images\No_DR\8fbb2ca39911.png",No Diabetic Retinopathy,No_DR,No Diabetic Retinopathy,0.0101
+"D:\Coding\diabetic-retinopathy\data\colored_images\No_DR\6c9c902a97de.png",No Diabetic Retinopathy,No_DR,No Diabetic Retinopathy,0.0228
+"D:\Coding\diabetic-retinopathy\data\colored_images\Moderate\6531070bf03c.png",Diabetic Retinopathy,Moderate,Diabetic Retinopathy,1.0000
+"D:\Coding\diabetic-retinopathy\data\colored_images\No_DR\b1c6f0997e27.png",No Diabetic Retinopathy,No_DR,No Diabetic Retinopathy,0.0008
+"D:\Coding\diabetic-retinopathy\data\colored_images\No_DR\f0860c21533b.png",No Diabetic Retinopathy,No_DR,No Diabetic Retinopathy,0.0047
+"D:\Coding\diabetic-retinopathy\data\colored_images\No_DR\84b4da14bc23.png",No Diabetic Retinopathy,No_DR,No Diabetic Retinopathy,0.0000
+"D:\Coding\diabetic-retinopathy\data\colored_images\No_DR\1d2472849dce.png",No Diabetic Retinopathy,No_DR,No Diabetic Retinopathy,0.0000
+"D:\Coding\diabetic-retinopathy\data\colored_images\Severe\537e50fdf22e.png",Diabetic Retinopathy,Severe,Diabetic Retinopathy,1.0000
+"D:\Coding\diabetic-retinopathy\data\colored_images\Moderate\d8404680bba6.png",Diabetic Retinopathy,Moderate,Diabetic Retinopathy,0.9998
+"D:\Coding\diabetic-retinopathy\data\colored_images\Severe\dbfd238b3468.png",Diabetic Retinopathy,Severe,Diabetic Retinopathy,1.0000
+"D:\Coding\diabetic-retinopathy\data\colored_images\No_DR\81704925f759.png",No Diabetic Retinopathy,No_DR,No Diabetic Retinopathy,0.0000
+"D:\Coding\diabetic-retinopathy\data\colored_images\Proliferate_DR\b3819a805dca.png",Diabetic Retinopathy,Proliferate_DR,Diabetic Retinopathy,1.0000
+"D:\Coding\diabetic-retinopathy\data\colored_images\No_DR\3d2ecffe0386.png",No Diabetic Retinopathy,No_DR,No Diabetic Retinopathy,0.0007
+"D:\Coding\diabetic-retinopathy\data\colored_images\No_DR\c06024f05a16.png",No Diabetic Retinopathy,No_DR,No Diabetic Retinopathy,0.0011
+"D:\Coding\diabetic-retinopathy\data\colored_images\Severe\bb7e0a2544cd.png",Diabetic Retinopathy,Severe,Diabetic Retinopathy,1.0000
+"D:\Coding\diabetic-retinopathy\data\colored_images\No_DR\4860f7813654.png",No Diabetic Retinopathy,No_DR,No Diabetic Retinopathy,0.0265
+"D:\Coding\diabetic-retinopathy\data\colored_images\Moderate\a04fb36db784.png",Diabetic Retinopathy,Moderate,Diabetic Retinopathy,1.0000
+"D:\Coding\diabetic-retinopathy\data\colored_images\No_DR\33b91def2035.png",No Diabetic Retinopathy,No_DR,No Diabetic Retinopathy,0.0001
+"D:\Coding\diabetic-retinopathy\data\colored_images\Proliferate_DR\262ad704319c.png",Diabetic Retinopathy,Proliferate_DR,Diabetic Retinopathy,1.0000
+"D:\Coding\diabetic-retinopathy\data\colored_images\Moderate\3e6bfc4d5c65.png",Diabetic Retinopathy,Moderate,Diabetic Retinopathy,0.9999
+"D:\Coding\diabetic-retinopathy\data\colored_images\Moderate\09f6ab477654.png",Diabetic Retinopathy,Moderate,Diabetic Retinopathy,1.0000
+"D:\Coding\diabetic-retinopathy\data\colored_images\No_DR\165c548185f8.png",No Diabetic Retinopathy,No_DR,No Diabetic Retinopathy,0.0001
+"D:\Coding\diabetic-retinopathy\data\colored_images\No_DR\f91cfa82b9d4.png",No Diabetic Retinopathy,No_DR,No Diabetic Retinopathy,0.0001
+"D:\Coding\diabetic-retinopathy\data\colored_images\Proliferate_DR\b37aae3c8fe1.png",Diabetic Retinopathy,Proliferate_DR,Diabetic Retinopathy,0.8803
+"D:\Coding\diabetic-retinopathy\data\colored_images\No_DR\201f6e10c108.png",No Diabetic Retinopathy,No_DR,No Diabetic Retinopathy,0.0000
+"D:\Coding\diabetic-retinopathy\data\colored_images\No_DR\2221cf5c7935.png",No Diabetic Retinopathy,No_DR,Diabetic Retinopathy,0.9996
+"D:\Coding\diabetic-retinopathy\data\colored_images\No_DR\6110ecb3bb1c.png",No Diabetic Retinopathy,No_DR,No Diabetic Retinopathy,0.0011
+"D:\Coding\diabetic-retinopathy\data\colored_images\No_DR\e9678824215d.png",No Diabetic Retinopathy,No_DR,No Diabetic Retinopathy,0.0000
+"D:\Coding\diabetic-retinopathy\data\colored_images\Mild\cae51154e1ce.png",Diabetic Retinopathy,Mild,Diabetic Retinopathy,0.9999
+"D:\Coding\diabetic-retinopathy\data\colored_images\No_DR\aafb0c944f14.png",No Diabetic Retinopathy,No_DR,No Diabetic Retinopathy,0.0017
+"D:\Coding\diabetic-retinopathy\data\colored_images\No_DR\b86fb2d5be1a.png",No Diabetic Retinopathy,No_DR,No Diabetic Retinopathy,0.0001
+"D:\Coding\diabetic-retinopathy\data\colored_images\Proliferate_DR\82bb8a01935f.png",Diabetic Retinopathy,Proliferate_DR,Diabetic Retinopathy,1.0000
+"D:\Coding\diabetic-retinopathy\data\colored_images\No_DR\a4012932e18d.png",No Diabetic Retinopathy,No_DR,No Diabetic Retinopathy,0.2129
+"D:\Coding\diabetic-retinopathy\data\colored_images\Severe\72595230840c.png",Diabetic Retinopathy,Severe,Diabetic Retinopathy,1.0000
+"D:\Coding\diabetic-retinopathy\data\colored_images\Proliferate_DR\a5c9a8c726b2.png",Diabetic Retinopathy,Proliferate_DR,Diabetic Retinopathy,0.9999
+"D:\Coding\diabetic-retinopathy\data\colored_images\No_DR\c639d837f5e4.png",No Diabetic Retinopathy,No_DR,No Diabetic Retinopathy,0.0000
+"D:\Coding\diabetic-retinopathy\data\colored_images\No_DR\aa94cc4bfd84.png",No Diabetic Retinopathy,No_DR,No Diabetic Retinopathy,0.1328
+"D:\Coding\diabetic-retinopathy\data\colored_images\No_DR\c755a0c4edcc.png",No Diabetic Retinopathy,No_DR,No Diabetic Retinopathy,0.0013
+"D:\Coding\diabetic-retinopathy\data\colored_images\No_DR\70d0392397de.png",No Diabetic Retinopathy,No_DR,Diabetic Retinopathy,0.8396
+"D:\Coding\diabetic-retinopathy\data\colored_images\No_DR\d160ebef4117.png",No Diabetic Retinopathy,No_DR,No Diabetic Retinopathy,0.0020
+"D:\Coding\diabetic-retinopathy\data\colored_images\Severe\093a42649c29.png",Diabetic Retinopathy,Severe,Diabetic Retinopathy,1.0000
+"D:\Coding\diabetic-retinopathy\data\colored_images\No_DR\96793edb1003.png",No Diabetic Retinopathy,No_DR,No Diabetic Retinopathy,0.2415
+"D:\Coding\diabetic-retinopathy\data\colored_images\Moderate\a804cef3e51f.png",Diabetic Retinopathy,Moderate,Diabetic Retinopathy,0.9427
+"D:\Coding\diabetic-retinopathy\data\colored_images\No_DR\c58e5c0c5b33.png",No Diabetic Retinopathy,No_DR,No Diabetic Retinopathy,0.0044
+"D:\Coding\diabetic-retinopathy\data\colored_images\Severe\4360a112db10.png",Diabetic Retinopathy,Severe,Diabetic Retinopathy,1.0000
+"D:\Coding\diabetic-retinopathy\data\colored_images\Moderate\1ade1e949383.png",Diabetic Retinopathy,Moderate,Diabetic Retinopathy,1.0000
+"D:\Coding\diabetic-retinopathy\data\colored_images\No_DR\2974c6ad1d58.png",No Diabetic Retinopathy,No_DR,No Diabetic Retinopathy,0.0417
+"D:\Coding\diabetic-retinopathy\data\colored_images\Moderate\c4e8b1ec8893.png",Diabetic Retinopathy,Moderate,No Diabetic Retinopathy,0.2797
+"D:\Coding\diabetic-retinopathy\data\colored_images\No_DR\67d8f94f04e0.png",No Diabetic Retinopathy,No_DR,No Diabetic Retinopathy,0.0000
+"D:\Coding\diabetic-retinopathy\data\colored_images\No_DR\69c4cbb630de.png",No Diabetic Retinopathy,No_DR,No Diabetic Retinopathy,0.0000
+"D:\Coding\diabetic-retinopathy\data\colored_images\No_DR\784d6d302f98.png",No Diabetic Retinopathy,No_DR,No Diabetic Retinopathy,0.0004
+"D:\Coding\diabetic-retinopathy\data\colored_images\No_DR\ec6659926105.png",No Diabetic Retinopathy,No_DR,No Diabetic Retinopathy,0.0059
+"D:\Coding\diabetic-retinopathy\data\colored_images\No_DR\495106ae3b68.png",No Diabetic Retinopathy,No_DR,No Diabetic Retinopathy,0.0001
+"D:\Coding\diabetic-retinopathy\data\colored_images\Moderate\f2094a20b275.png",Diabetic Retinopathy,Moderate,Diabetic Retinopathy,0.8217
+"D:\Coding\diabetic-retinopathy\data\colored_images\No_DR\b9d0b83d70c3.png",No Diabetic Retinopathy,No_DR,No Diabetic Retinopathy,0.0003
+"D:\Coding\diabetic-retinopathy\data\colored_images\Moderate\541db13517e2.png",Diabetic Retinopathy,Moderate,Diabetic Retinopathy,0.9999
+"D:\Coding\diabetic-retinopathy\data\colored_images\No_DR\73ba798fee25.png",No Diabetic Retinopathy,No_DR,No Diabetic Retinopathy,0.0001
+"D:\Coding\diabetic-retinopathy\data\colored_images\No_DR\a34fc5376669.png",No Diabetic Retinopathy,No_DR,No Diabetic Retinopathy,0.0000
+"D:\Coding\diabetic-retinopathy\data\colored_images\No_DR\17f6c7072f61.png",No Diabetic Retinopathy,No_DR,No Diabetic Retinopathy,0.0002
+"D:\Coding\diabetic-retinopathy\data\colored_images\No_DR\0423237770a7.png",No Diabetic Retinopathy,No_DR,No Diabetic Retinopathy,0.0000
+"D:\Coding\diabetic-retinopathy\data\colored_images\Moderate\a688f20f8895.png",Diabetic Retinopathy,Moderate,Diabetic Retinopathy,1.0000
+"D:\Coding\diabetic-retinopathy\data\colored_images\No_DR\83517eaeccb9.png",No Diabetic Retinopathy,No_DR,No Diabetic Retinopathy,0.0206
+"D:\Coding\diabetic-retinopathy\data\colored_images\Proliferate_DR\27e2be850a99.png",Diabetic Retinopathy,Proliferate_DR,Diabetic Retinopathy,1.0000
+"D:\Coding\diabetic-retinopathy\data\colored_images\No_DR\f06e7a9df795.png",No Diabetic Retinopathy,No_DR,No Diabetic Retinopathy,0.0001
+"D:\Coding\diabetic-retinopathy\data\colored_images\No_DR\b8e9a8f4617d.png",No Diabetic Retinopathy,No_DR,No Diabetic Retinopathy,0.0000
+"D:\Coding\diabetic-retinopathy\data\colored_images\Proliferate_DR\29bc0e721cfe.png",Diabetic Retinopathy,Proliferate_DR,Diabetic Retinopathy,1.0000
+"D:\Coding\diabetic-retinopathy\data\colored_images\No_DR\76cb010f7aa0.png",No Diabetic Retinopathy,No_DR,No Diabetic Retinopathy,0.0000
+"D:\Coding\diabetic-retinopathy\data\colored_images\No_DR\abbb8791785e.png",No Diabetic Retinopathy,No_DR,No Diabetic Retinopathy,0.0646
+"D:\Coding\diabetic-retinopathy\data\colored_images\Proliferate_DR\3f752fcccec0.png",Diabetic Retinopathy,Proliferate_DR,Diabetic Retinopathy,1.0000
+"D:\Coding\diabetic-retinopathy\data\colored_images\Mild\c0968d41eb93.png",Diabetic Retinopathy,Mild,Diabetic Retinopathy,0.9999
+"D:\Coding\diabetic-retinopathy\data\colored_images\No_DR\77acc2cafee1.png",No Diabetic Retinopathy,No_DR,No Diabetic Retinopathy,0.0074
+"D:\Coding\diabetic-retinopathy\data\colored_images\No_DR\26fc2358a38d.png",No Diabetic Retinopathy,No_DR,No Diabetic Retinopathy,0.0001
+"D:\Coding\diabetic-retinopathy\data\colored_images\No_DR\1ee355480567.png",No Diabetic Retinopathy,No_DR,No Diabetic Retinopathy,0.0000
+"D:\Coding\diabetic-retinopathy\data\colored_images\Mild\7116128c65ab.png",Diabetic Retinopathy,Mild,Diabetic Retinopathy,0.9976
+"D:\Coding\diabetic-retinopathy\data\colored_images\No_DR\44271f3cb18f.png",No Diabetic Retinopathy,No_DR,No Diabetic Retinopathy,0.0000
+"D:\Coding\diabetic-retinopathy\data\colored_images\Mild\5090917a2676.png",Diabetic Retinopathy,Mild,Diabetic Retinopathy,0.9810
+"D:\Coding\diabetic-retinopathy\data\colored_images\Mild\40e9b5630438.png",Diabetic Retinopathy,Mild,Diabetic Retinopathy,1.0000
+"D:\Coding\diabetic-retinopathy\data\colored_images\No_DR\de18071c36e6.png",No Diabetic Retinopathy,No_DR,No Diabetic Retinopathy,0.0044
+"D:\Coding\diabetic-retinopathy\data\colored_images\Moderate\a386ec9aabde.png",Diabetic Retinopathy,Moderate,Diabetic Retinopathy,1.0000
+"D:\Coding\diabetic-retinopathy\data\colored_images\Severe\3b018e8b7303.png",Diabetic Retinopathy,Severe,Diabetic Retinopathy,0.9343
+"D:\Coding\diabetic-retinopathy\data\colored_images\No_DR\f1979147aad4.png",No Diabetic Retinopathy,No_DR,No Diabetic Retinopathy,0.0030
+"D:\Coding\diabetic-retinopathy\data\colored_images\Severe\50a2aef380c8.png",Diabetic Retinopathy,Severe,Diabetic Retinopathy,1.0000
+"D:\Coding\diabetic-retinopathy\data\colored_images\Mild\365f8c01d994.png",Diabetic Retinopathy,Mild,Diabetic Retinopathy,0.9868
+"D:\Coding\diabetic-retinopathy\data\colored_images\Moderate\e599151ca14b.png",Diabetic Retinopathy,Moderate,Diabetic Retinopathy,1.0000
+"D:\Coding\diabetic-retinopathy\data\colored_images\No_DR\c704bd669f36.png",No Diabetic Retinopathy,No_DR,No Diabetic Retinopathy,0.0000
+"D:\Coding\diabetic-retinopathy\data\colored_images\Moderate\2e79041ef722.png",Diabetic Retinopathy,Moderate,Diabetic Retinopathy,1.0000
+"D:\Coding\diabetic-retinopathy\data\colored_images\Moderate\a49b0b4484ea.png",Diabetic Retinopathy,Moderate,Diabetic Retinopathy,0.9510
+"D:\Coding\diabetic-retinopathy\data\colored_images\No_DR\8e67f2d7e0ee.png",No Diabetic Retinopathy,No_DR,No Diabetic Retinopathy,0.0000
+"D:\Coding\diabetic-retinopathy\data\colored_images\No_DR\6155cf375354.png",No Diabetic Retinopathy,No_DR,No Diabetic Retinopathy,0.0037
+"D:\Coding\diabetic-retinopathy\data\colored_images\No_DR\a61723fc38c2.png",No Diabetic Retinopathy,No_DR,No Diabetic Retinopathy,0.0084
+"D:\Coding\diabetic-retinopathy\data\colored_images\Moderate\c9d42d7534e0.png",Diabetic Retinopathy,Moderate,Diabetic Retinopathy,1.0000
+"D:\Coding\diabetic-retinopathy\data\colored_images\No_DR\8d4d14a4ab07.png",No Diabetic Retinopathy,No_DR,No Diabetic Retinopathy,0.0955
+"D:\Coding\diabetic-retinopathy\data\colored_images\No_DR\ec01f0862669.png",No Diabetic Retinopathy,No_DR,No Diabetic Retinopathy,0.0014
+"D:\Coding\diabetic-retinopathy\data\colored_images\Moderate\4b422b48d0d4.png",Diabetic Retinopathy,Moderate,Diabetic Retinopathy,1.0000
+"D:\Coding\diabetic-retinopathy\data\colored_images\Mild\cc9270f06b65.png",Diabetic Retinopathy,Mild,Diabetic Retinopathy,0.9998
+"D:\Coding\diabetic-retinopathy\data\colored_images\Proliferate_DR\7c90ab025331.png",Diabetic Retinopathy,Proliferate_DR,Diabetic Retinopathy,0.9990
+"D:\Coding\diabetic-retinopathy\data\colored_images\No_DR\da6389d129aa.png",No Diabetic Retinopathy,No_DR,Diabetic Retinopathy,1.0000
+"D:\Coding\diabetic-retinopathy\data\colored_images\Moderate\6d454444f17c.png",Diabetic Retinopathy,Moderate,Diabetic Retinopathy,1.0000
+"D:\Coding\diabetic-retinopathy\data\colored_images\No_DR\4aa3d771c5e4.png",No Diabetic Retinopathy,No_DR,No Diabetic Retinopathy,0.0024
+"D:\Coding\diabetic-retinopathy\data\colored_images\No_DR\d56d32a1d62d.png",No Diabetic Retinopathy,No_DR,No Diabetic Retinopathy,0.0000
+"D:\Coding\diabetic-retinopathy\data\colored_images\No_DR\8d4ff745a409.png",No Diabetic Retinopathy,No_DR,No Diabetic Retinopathy,0.0678
+"D:\Coding\diabetic-retinopathy\data\colored_images\Severe\74eee788edee.png",Diabetic Retinopathy,Severe,Diabetic Retinopathy,1.0000
+"D:\Coding\diabetic-retinopathy\data\colored_images\No_DR\ec363f48867b.png",No Diabetic Retinopathy,No_DR,No Diabetic Retinopathy,0.0000
+"D:\Coding\diabetic-retinopathy\data\colored_images\No_DR\ea68b58a6e8f.png",No Diabetic Retinopathy,No_DR,No Diabetic Retinopathy,0.0010
+"D:\Coding\diabetic-retinopathy\data\colored_images\No_DR\dcc6c0ad5cad.png",No Diabetic Retinopathy,No_DR,No Diabetic Retinopathy,0.0039
+"D:\Coding\diabetic-retinopathy\data\colored_images\No_DR\3f6bccf21ce8.png",No Diabetic Retinopathy,No_DR,No Diabetic Retinopathy,0.0013
+"D:\Coding\diabetic-retinopathy\data\colored_images\Proliferate_DR\6cfb7b44ef6f.png",Diabetic Retinopathy,Proliferate_DR,Diabetic Retinopathy,0.9980
+"D:\Coding\diabetic-retinopathy\data\colored_images\Moderate\7877be80901c.png",Diabetic Retinopathy,Moderate,Diabetic Retinopathy,0.9975
+"D:\Coding\diabetic-retinopathy\data\colored_images\Moderate\0fcfc6301f3d.png",Diabetic Retinopathy,Moderate,Diabetic Retinopathy,0.9986
+"D:\Coding\diabetic-retinopathy\data\colored_images\Mild\c96f743915b5.png",Diabetic Retinopathy,Mild,Diabetic Retinopathy,1.0000
+"D:\Coding\diabetic-retinopathy\data\colored_images\No_DR\a11c62cb3f86.png",No Diabetic Retinopathy,No_DR,No Diabetic Retinopathy,0.0001
+"D:\Coding\diabetic-retinopathy\data\colored_images\Moderate\e17507a4a1f5.png",Diabetic Retinopathy,Moderate,Diabetic Retinopathy,1.0000
+"D:\Coding\diabetic-retinopathy\data\colored_images\No_DR\568455854a11.png",No Diabetic Retinopathy,No_DR,No Diabetic Retinopathy,0.0004
+"D:\Coding\diabetic-retinopathy\data\colored_images\No_DR\7f43becd3e83.png",No Diabetic Retinopathy,No_DR,No Diabetic Retinopathy,0.4334
+"D:\Coding\diabetic-retinopathy\data\colored_images\No_DR\958c1fa044ba.png",No Diabetic Retinopathy,No_DR,No Diabetic Retinopathy,0.0007
+"D:\Coding\diabetic-retinopathy\data\colored_images\No_DR\66b88a4bc474.png",No Diabetic Retinopathy,No_DR,No Diabetic Retinopathy,0.0000
+"D:\Coding\diabetic-retinopathy\data\colored_images\No_DR\96ce10a1dbd7.png",No Diabetic Retinopathy,No_DR,No Diabetic Retinopathy,0.0360
+"D:\Coding\diabetic-retinopathy\data\colored_images\No_DR\274f4de2a59d.png",No Diabetic Retinopathy,No_DR,No Diabetic Retinopathy,0.0514
+"D:\Coding\diabetic-retinopathy\data\colored_images\No_DR\415d5c5e785f.png",No Diabetic Retinopathy,No_DR,No Diabetic Retinopathy,0.0001
+"D:\Coding\diabetic-retinopathy\data\colored_images\Moderate\1c6d119c3d70.png",Diabetic Retinopathy,Moderate,Diabetic Retinopathy,1.0000
+"D:\Coding\diabetic-retinopathy\data\colored_images\No_DR\253e96488cfb.png",No Diabetic Retinopathy,No_DR,Diabetic Retinopathy,0.9956
+"D:\Coding\diabetic-retinopathy\data\colored_images\Moderate\1bea04b2bb2d.png",Diabetic Retinopathy,Moderate,Diabetic Retinopathy,1.0000
+"D:\Coding\diabetic-retinopathy\data\colored_images\Moderate\e3e490babc0c.png",Diabetic Retinopathy,Moderate,Diabetic Retinopathy,0.9998
+"D:\Coding\diabetic-retinopathy\data\colored_images\Moderate\6733544ae7a6.png",Diabetic Retinopathy,Moderate,Diabetic Retinopathy,0.9952
+"D:\Coding\diabetic-retinopathy\data\colored_images\Proliferate_DR\3b232b394e4f.png",Diabetic Retinopathy,Proliferate_DR,Diabetic Retinopathy,0.9998
+"D:\Coding\diabetic-retinopathy\data\colored_images\Moderate\3c311c9109b0.png",Diabetic Retinopathy,Moderate,Diabetic Retinopathy,1.0000
+"D:\Coding\diabetic-retinopathy\data\colored_images\Severe\e32a359be36d.png",Diabetic Retinopathy,Severe,Diabetic Retinopathy,1.0000
+"D:\Coding\diabetic-retinopathy\data\colored_images\Mild\0eb52045349f.png",Diabetic Retinopathy,Mild,Diabetic Retinopathy,1.0000
+"D:\Coding\diabetic-retinopathy\data\colored_images\Proliferate_DR\c1799a6f5c65.png",Diabetic Retinopathy,Proliferate_DR,Diabetic Retinopathy,1.0000
+"D:\Coding\diabetic-retinopathy\data\colored_images\Proliferate_DR\3b185ac445d0.png",Diabetic Retinopathy,Proliferate_DR,Diabetic Retinopathy,1.0000
+"D:\Coding\diabetic-retinopathy\data\colored_images\No_DR\7526cf435753.png",No Diabetic Retinopathy,No_DR,No Diabetic Retinopathy,0.0009
+"D:\Coding\diabetic-retinopathy\data\colored_images\No_DR\0232dfea7547.png",No Diabetic Retinopathy,No_DR,No Diabetic Retinopathy,0.0000
+"D:\Coding\diabetic-retinopathy\data\colored_images\No_DR\9a56cfb980ec.png",No Diabetic Retinopathy,No_DR,No Diabetic Retinopathy,0.0000
+"D:\Coding\diabetic-retinopathy\data\colored_images\Proliferate_DR\63b4d030b016.png",Diabetic Retinopathy,Proliferate_DR,Diabetic Retinopathy,1.0000
+"D:\Coding\diabetic-retinopathy\data\colored_images\No_DR\0db1d8dcf219.png",No Diabetic Retinopathy,No_DR,No Diabetic Retinopathy,0.0015
+"D:\Coding\diabetic-retinopathy\data\colored_images\No_DR\18621b9ca978.png",No Diabetic Retinopathy,No_DR,No Diabetic Retinopathy,0.0013
+"D:\Coding\diabetic-retinopathy\data\colored_images\No_DR\a3132c8828e4.png",No Diabetic Retinopathy,No_DR,No Diabetic Retinopathy,0.0000
+"D:\Coding\diabetic-retinopathy\data\colored_images\No_DR\5ce5eeaf757a.png",No Diabetic Retinopathy,No_DR,No Diabetic Retinopathy,0.0073
+"D:\Coding\diabetic-retinopathy\data\colored_images\No_DR\3af9aaa880e9.png",No Diabetic Retinopathy,No_DR,No Diabetic Retinopathy,0.0086
+"D:\Coding\diabetic-retinopathy\data\colored_images\Moderate\51d780864365.png",Diabetic Retinopathy,Moderate,Diabetic Retinopathy,1.0000
+"D:\Coding\diabetic-retinopathy\data\colored_images\Moderate\f920ccd926db.png",Diabetic Retinopathy,Moderate,Diabetic Retinopathy,0.9999
+"D:\Coding\diabetic-retinopathy\data\colored_images\Moderate\b1f4122fd36a.png",Diabetic Retinopathy,Moderate,Diabetic Retinopathy,1.0000
+"D:\Coding\diabetic-retinopathy\data\colored_images\Mild\9ed666e982cd.png",Diabetic Retinopathy,Mild,Diabetic Retinopathy,1.0000
+"D:\Coding\diabetic-retinopathy\data\colored_images\No_DR\53ddae6a619e.png",No Diabetic Retinopathy,No_DR,No Diabetic Retinopathy,0.0000
+"D:\Coding\diabetic-retinopathy\data\colored_images\No_DR\4dd4a4bf2421.png",No Diabetic Retinopathy,No_DR,No Diabetic Retinopathy,0.0007
+"D:\Coding\diabetic-retinopathy\data\colored_images\Proliferate_DR\1c4f3aa4df06.png",Diabetic Retinopathy,Proliferate_DR,Diabetic Retinopathy,1.0000
+"D:\Coding\diabetic-retinopathy\data\colored_images\No_DR\b82dfa63a75f.png",No Diabetic Retinopathy,No_DR,No Diabetic Retinopathy,0.0000
+"D:\Coding\diabetic-retinopathy\data\colored_images\Moderate\6e68e742f5bc.png",Diabetic Retinopathy,Moderate,Diabetic Retinopathy,0.9831
+"D:\Coding\diabetic-retinopathy\data\colored_images\No_DR\178412895d5e.png",No Diabetic Retinopathy,No_DR,No Diabetic Retinopathy,0.0007
+"D:\Coding\diabetic-retinopathy\data\colored_images\Moderate\acc9f29538c4.png",Diabetic Retinopathy,Moderate,Diabetic Retinopathy,0.9986
+"D:\Coding\diabetic-retinopathy\data\colored_images\Severe\e19936582c61.png",Diabetic Retinopathy,Severe,Diabetic Retinopathy,1.0000
+"D:\Coding\diabetic-retinopathy\data\colored_images\Mild\531b39880c32.png",Diabetic Retinopathy,Mild,Diabetic Retinopathy,1.0000
+"D:\Coding\diabetic-retinopathy\data\colored_images\Moderate\524f240e0c90.png",Diabetic Retinopathy,Moderate,Diabetic Retinopathy,1.0000
+"D:\Coding\diabetic-retinopathy\data\colored_images\Moderate\a45d77edf8d9.png",Diabetic Retinopathy,Moderate,Diabetic Retinopathy,0.9354
+"D:\Coding\diabetic-retinopathy\data\colored_images\Mild\6c6efb6b1358.png",Diabetic Retinopathy,Mild,Diabetic Retinopathy,0.9998
+"D:\Coding\diabetic-retinopathy\data\colored_images\Moderate\efff2f1a35f5.png",Diabetic Retinopathy,Moderate,Diabetic Retinopathy,1.0000
+"D:\Coding\diabetic-retinopathy\data\colored_images\No_DR\fb88783de055.png",No Diabetic Retinopathy,No_DR,No Diabetic Retinopathy,0.0000
+"D:\Coding\diabetic-retinopathy\data\colored_images\No_DR\f35d80bb1a22.png",No Diabetic Retinopathy,No_DR,No Diabetic Retinopathy,0.0207
+"D:\Coding\diabetic-retinopathy\data\colored_images\No_DR\a82a12ad3fb1.png",No Diabetic Retinopathy,No_DR,No Diabetic Retinopathy,0.0155
+"D:\Coding\diabetic-retinopathy\data\colored_images\Moderate\3ffa14d60b24.png",Diabetic Retinopathy,Moderate,Diabetic Retinopathy,1.0000
+"D:\Coding\diabetic-retinopathy\data\colored_images\Moderate\1006345f70b7.png",Diabetic Retinopathy,Moderate,Diabetic Retinopathy,1.0000
+"D:\Coding\diabetic-retinopathy\data\colored_images\No_DR\4ec7796df40e.png",No Diabetic Retinopathy,No_DR,No Diabetic Retinopathy,0.0000
+"D:\Coding\diabetic-retinopathy\data\colored_images\No_DR\a821b6ecef33.png",No Diabetic Retinopathy,No_DR,No Diabetic Retinopathy,0.0002
+"D:\Coding\diabetic-retinopathy\data\colored_images\Proliferate_DR\e3ab63dc9a60.png",Diabetic Retinopathy,Proliferate_DR,Diabetic Retinopathy,0.9993
+"D:\Coding\diabetic-retinopathy\data\colored_images\Moderate\77e7c7a160c8.png",Diabetic Retinopathy,Moderate,No Diabetic Retinopathy,0.0043
+"D:\Coding\diabetic-retinopathy\data\colored_images\Moderate\57a5f1015504.png",Diabetic Retinopathy,Moderate,Diabetic Retinopathy,0.9999
+"D:\Coding\diabetic-retinopathy\data\colored_images\Moderate\b8fb9f55cd6d.png",Diabetic Retinopathy,Moderate,Diabetic Retinopathy,1.0000
+"D:\Coding\diabetic-retinopathy\data\colored_images\Proliferate_DR\1b32e1d775ea.png",Diabetic Retinopathy,Proliferate_DR,Diabetic Retinopathy,1.0000
+"D:\Coding\diabetic-retinopathy\data\colored_images\Moderate\7d8f67cadc29.png",Diabetic Retinopathy,Moderate,Diabetic Retinopathy,0.9835
+"D:\Coding\diabetic-retinopathy\data\colored_images\No_DR\d1cf31577a59.png",No Diabetic Retinopathy,No_DR,No Diabetic Retinopathy,0.0001
+"D:\Coding\diabetic-retinopathy\data\colored_images\No_DR\233d948e2544.png",No Diabetic Retinopathy,No_DR,Diabetic Retinopathy,0.6584
+"D:\Coding\diabetic-retinopathy\data\colored_images\No_DR\b553e7909535.png",No Diabetic Retinopathy,No_DR,No Diabetic Retinopathy,0.0001
+"D:\Coding\diabetic-retinopathy\data\colored_images\No_DR\5fcff7280019.png",No Diabetic Retinopathy,No_DR,No Diabetic Retinopathy,0.0022
+"D:\Coding\diabetic-retinopathy\data\colored_images\No_DR\b35cad8fe2d7.png",No Diabetic Retinopathy,No_DR,Diabetic Retinopathy,0.9999
+"D:\Coding\diabetic-retinopathy\data\colored_images\No_DR\735836b1ffa6.png",No Diabetic Retinopathy,No_DR,Diabetic Retinopathy,1.0000
+"D:\Coding\diabetic-retinopathy\data\colored_images\No_DR\05195a3db5e2.png",No Diabetic Retinopathy,No_DR,No Diabetic Retinopathy,0.0002
+"D:\Coding\diabetic-retinopathy\data\colored_images\Moderate\b99794a0beed.png",Diabetic Retinopathy,Moderate,Diabetic Retinopathy,0.9816
+"D:\Coding\diabetic-retinopathy\data\colored_images\No_DR\4731e708ede3.png",No Diabetic Retinopathy,No_DR,No Diabetic Retinopathy,0.0773
+"D:\Coding\diabetic-retinopathy\data\colored_images\Mild\8fc09fecd22f.png",Diabetic Retinopathy,Mild,Diabetic Retinopathy,0.9998
+"D:\Coding\diabetic-retinopathy\data\colored_images\Mild\3ee17aa12e46.png",Diabetic Retinopathy,Mild,Diabetic Retinopathy,0.9983
+"D:\Coding\diabetic-retinopathy\data\colored_images\No_DR\da3a2275c850.png",No Diabetic Retinopathy,No_DR,No Diabetic Retinopathy,0.0013
+"D:\Coding\diabetic-retinopathy\data\colored_images\Severe\191a711852bd.png",Diabetic Retinopathy,Severe,Diabetic Retinopathy,1.0000
+"D:\Coding\diabetic-retinopathy\data\colored_images\Severe\aba3063c5413.png",Diabetic Retinopathy,Severe,Diabetic Retinopathy,1.0000
+"D:\Coding\diabetic-retinopathy\data\colored_images\No_DR\aafe980edd0c.png",No Diabetic Retinopathy,No_DR,No Diabetic Retinopathy,0.0345
+"D:\Coding\diabetic-retinopathy\data\colored_images\Severe\c76664770c07.png",Diabetic Retinopathy,Severe,Diabetic Retinopathy,1.0000
+"D:\Coding\diabetic-retinopathy\data\colored_images\Moderate\8860c7b11530.png",Diabetic Retinopathy,Moderate,Diabetic Retinopathy,0.9999
+"D:\Coding\diabetic-retinopathy\data\colored_images\Mild\f72ef9ceeaa8.png",Diabetic Retinopathy,Mild,Diabetic Retinopathy,0.6047
+"D:\Coding\diabetic-retinopathy\data\colored_images\Mild\e26d8718ca58.png",Diabetic Retinopathy,Mild,No Diabetic Retinopathy,0.3985
+"D:\Coding\diabetic-retinopathy\data\colored_images\No_DR\98441214557f.png",No Diabetic Retinopathy,No_DR,No Diabetic Retinopathy,0.0296
+"D:\Coding\diabetic-retinopathy\data\colored_images\Moderate\525acfea47e8.png",Diabetic Retinopathy,Moderate,Diabetic Retinopathy,1.0000
+"D:\Coding\diabetic-retinopathy\data\colored_images\Proliferate_DR\69fff98cb32a.png",Diabetic Retinopathy,Proliferate_DR,Diabetic Retinopathy,1.0000
+"D:\Coding\diabetic-retinopathy\data\colored_images\Moderate\711d1480d2e3.png",Diabetic Retinopathy,Moderate,Diabetic Retinopathy,1.0000
+"D:\Coding\diabetic-retinopathy\data\colored_images\No_DR\0ef4c61dc056.png",No Diabetic Retinopathy,No_DR,No Diabetic Retinopathy,0.0002
+"D:\Coding\diabetic-retinopathy\data\colored_images\No_DR\a9b3177f01c0.png",No Diabetic Retinopathy,No_DR,No Diabetic Retinopathy,0.0394
+"D:\Coding\diabetic-retinopathy\data\colored_images\Mild\77a9538b8362.png",Diabetic Retinopathy,Mild,Diabetic Retinopathy,1.0000
+"D:\Coding\diabetic-retinopathy\data\colored_images\No_DR\2bb3c492d6d3.png",No Diabetic Retinopathy,No_DR,No Diabetic Retinopathy,0.0001
+"D:\Coding\diabetic-retinopathy\data\colored_images\Proliferate_DR\4bd941611343.png",Diabetic Retinopathy,Proliferate_DR,Diabetic Retinopathy,1.0000
+"D:\Coding\diabetic-retinopathy\data\colored_images\No_DR\2d558de2cabe.png",No Diabetic Retinopathy,No_DR,No Diabetic Retinopathy,0.0000
+"D:\Coding\diabetic-retinopathy\data\colored_images\No_DR\1e036f2e7095.png",No Diabetic Retinopathy,No_DR,No Diabetic Retinopathy,0.0000
+"D:\Coding\diabetic-retinopathy\data\colored_images\No_DR\e4ae1ee6aada.png",No Diabetic Retinopathy,No_DR,No Diabetic Retinopathy,0.0000
+"D:\Coding\diabetic-retinopathy\data\colored_images\Proliferate_DR\8fd7ad26e691.png",Diabetic Retinopathy,Proliferate_DR,Diabetic Retinopathy,1.0000
+"D:\Coding\diabetic-retinopathy\data\colored_images\Moderate\a3957df90a78.png",Diabetic Retinopathy,Moderate,Diabetic Retinopathy,0.9996
+"D:\Coding\diabetic-retinopathy\data\colored_images\Proliferate_DR\6cd606dc52e9.png",Diabetic Retinopathy,Proliferate_DR,Diabetic Retinopathy,0.9998
+"D:\Coding\diabetic-retinopathy\data\colored_images\No_DR\ab32db41c409.png",No Diabetic Retinopathy,No_DR,No Diabetic Retinopathy,0.0000
+"D:\Coding\diabetic-retinopathy\data\colored_images\Mild\ef8109305128.png",Diabetic Retinopathy,Mild,Diabetic Retinopathy,1.0000
+"D:\Coding\diabetic-retinopathy\data\colored_images\Mild\6377e23928f6.png",Diabetic Retinopathy,Mild,Diabetic Retinopathy,0.9837
+"D:\Coding\diabetic-retinopathy\data\colored_images\Mild\22098b1fe461.png",Diabetic Retinopathy,Mild,Diabetic Retinopathy,1.0000
+"D:\Coding\diabetic-retinopathy\data\colored_images\Proliferate_DR\f5e6226bd2e0.png",Diabetic Retinopathy,Proliferate_DR,Diabetic Retinopathy,1.0000
+"D:\Coding\diabetic-retinopathy\data\colored_images\Moderate\bdb98063fe84.png",Diabetic Retinopathy,Moderate,Diabetic Retinopathy,1.0000
+"D:\Coding\diabetic-retinopathy\data\colored_images\Moderate\82910bba4753.png",Diabetic Retinopathy,Moderate,Diabetic Retinopathy,1.0000
+"D:\Coding\diabetic-retinopathy\data\colored_images\Mild\0fb1053285cf.png",Diabetic Retinopathy,Mild,Diabetic Retinopathy,0.9997
+"D:\Coding\diabetic-retinopathy\data\colored_images\Moderate\a56230242a95.png",Diabetic Retinopathy,Moderate,Diabetic Retinopathy,1.0000
+"D:\Coding\diabetic-retinopathy\data\colored_images\No_DR\ccea49708830.png",No Diabetic Retinopathy,No_DR,No Diabetic Retinopathy,0.0000
+"D:\Coding\diabetic-retinopathy\data\colored_images\No_DR\7ad0c4975890.png",No Diabetic Retinopathy,No_DR,Diabetic Retinopathy,0.6810
+"D:\Coding\diabetic-retinopathy\data\colored_images\No_DR\2d07162a13b1.png",No Diabetic Retinopathy,No_DR,No Diabetic Retinopathy,0.4357
+"D:\Coding\diabetic-retinopathy\data\colored_images\Mild\db690e2d02f8.png",Diabetic Retinopathy,Mild,Diabetic Retinopathy,0.5314
+"D:\Coding\diabetic-retinopathy\data\colored_images\No_DR\18ce0cdc473d.png",No Diabetic Retinopathy,No_DR,No Diabetic Retinopathy,0.0000
+"D:\Coding\diabetic-retinopathy\data\colored_images\Moderate\d28bd830c171.png",Diabetic Retinopathy,Moderate,Diabetic Retinopathy,0.8274
+"D:\Coding\diabetic-retinopathy\data\colored_images\No_DR\be7f791a7877.png",No Diabetic Retinopathy,No_DR,No Diabetic Retinopathy,0.0000
+"D:\Coding\diabetic-retinopathy\data\colored_images\Moderate\60eeae3ba23d.png",Diabetic Retinopathy,Moderate,Diabetic Retinopathy,1.0000
+"D:\Coding\diabetic-retinopathy\data\colored_images\No_DR\c7c3d363bc86.png",No Diabetic Retinopathy,No_DR,No Diabetic Retinopathy,0.0795
+"D:\Coding\diabetic-retinopathy\data\colored_images\No_DR\482088e6be44.png",No Diabetic Retinopathy,No_DR,No Diabetic Retinopathy,0.0000
+"D:\Coding\diabetic-retinopathy\data\colored_images\Moderate\9f436886e056.png",Diabetic Retinopathy,Moderate,Diabetic Retinopathy,0.9979
+"D:\Coding\diabetic-retinopathy\data\colored_images\No_DR\e47452069ea1.png",No Diabetic Retinopathy,No_DR,No Diabetic Retinopathy,0.0000
+"D:\Coding\diabetic-retinopathy\data\colored_images\No_DR\c365c598ad4e.png",No Diabetic Retinopathy,No_DR,No Diabetic Retinopathy,0.0000
+"D:\Coding\diabetic-retinopathy\data\colored_images\No_DR\519c6e8f78dc.png",No Diabetic Retinopathy,No_DR,No Diabetic Retinopathy,0.0000
+"D:\Coding\diabetic-retinopathy\data\colored_images\No_DR\5f51192841f7.png",No Diabetic Retinopathy,No_DR,No Diabetic Retinopathy,0.0000
+"D:\Coding\diabetic-retinopathy\data\colored_images\Mild\8ff863f8874f.png",Diabetic Retinopathy,Mild,Diabetic Retinopathy,0.9999
+"D:\Coding\diabetic-retinopathy\data\colored_images\Mild\821789e9053f.png",Diabetic Retinopathy,Mild,No Diabetic Retinopathy,0.0816
+"D:\Coding\diabetic-retinopathy\data\colored_images\Moderate\eae901557a84.png",Diabetic Retinopathy,Moderate,Diabetic Retinopathy,0.8882
+"D:\Coding\diabetic-retinopathy\data\colored_images\Mild\a77dbec966d4.png",Diabetic Retinopathy,Mild,Diabetic Retinopathy,0.9997
+"D:\Coding\diabetic-retinopathy\data\colored_images\No_DR\ebf4b22240f4.png",No Diabetic Retinopathy,No_DR,No Diabetic Retinopathy,0.0001
+"D:\Coding\diabetic-retinopathy\data\colored_images\No_DR\f86d1c404acb.png",No Diabetic Retinopathy,No_DR,No Diabetic Retinopathy,0.0013
+"D:\Coding\diabetic-retinopathy\data\colored_images\Moderate\91e8af9ceee9.png",Diabetic Retinopathy,Moderate,Diabetic Retinopathy,1.0000
+"D:\Coding\diabetic-retinopathy\data\colored_images\No_DR\e893e86dde94.png",No Diabetic Retinopathy,No_DR,No Diabetic Retinopathy,0.0001
+"D:\Coding\diabetic-retinopathy\data\colored_images\Severe\3435fd8675a2.png",Diabetic Retinopathy,Severe,Diabetic Retinopathy,0.9999
+"D:\Coding\diabetic-retinopathy\data\colored_images\No_DR\a484bdf85b4c.png",No Diabetic Retinopathy,No_DR,No Diabetic Retinopathy,0.0777
+"D:\Coding\diabetic-retinopathy\data\colored_images\Moderate\3f8d5c940ba4.png",Diabetic Retinopathy,Moderate,Diabetic Retinopathy,1.0000
+"D:\Coding\diabetic-retinopathy\data\colored_images\No_DR\3f6c627e2ff2.png",No Diabetic Retinopathy,No_DR,No Diabetic Retinopathy,0.0032
+"D:\Coding\diabetic-retinopathy\data\colored_images\Moderate\b402daa0864c.png",Diabetic Retinopathy,Moderate,Diabetic Retinopathy,1.0000
+"D:\Coding\diabetic-retinopathy\data\colored_images\Proliferate_DR\cd54d022e37d.png",Diabetic Retinopathy,Proliferate_DR,Diabetic Retinopathy,1.0000
+"D:\Coding\diabetic-retinopathy\data\colored_images\No_DR\ff59d44a70a7.png",No Diabetic Retinopathy,No_DR,No Diabetic Retinopathy,0.0077
+"D:\Coding\diabetic-retinopathy\data\colored_images\No_DR\da949aa67a4f.png",No Diabetic Retinopathy,No_DR,No Diabetic Retinopathy,0.0000
+"D:\Coding\diabetic-retinopathy\data\colored_images\No_DR\5814cbd2e9bf.png",No Diabetic Retinopathy,No_DR,No Diabetic Retinopathy,0.0058
+"D:\Coding\diabetic-retinopathy\data\colored_images\Proliferate_DR\887c26fc0e1f.png",Diabetic Retinopathy,Proliferate_DR,Diabetic Retinopathy,0.9982
+"D:\Coding\diabetic-retinopathy\data\colored_images\No_DR\09237bf783a4.png",No Diabetic Retinopathy,No_DR,No Diabetic Retinopathy,0.0002
+"D:\Coding\diabetic-retinopathy\data\colored_images\Moderate\76fe19ff64fb.png",Diabetic Retinopathy,Moderate,Diabetic Retinopathy,0.9998
+"D:\Coding\diabetic-retinopathy\data\colored_images\No_DR\75a071608ea6.png",No Diabetic Retinopathy,No_DR,No Diabetic Retinopathy,0.0002
+"D:\Coding\diabetic-retinopathy\data\colored_images\No_DR\9ba469af2980.png",No Diabetic Retinopathy,No_DR,No Diabetic Retinopathy,0.4298
+"D:\Coding\diabetic-retinopathy\data\colored_images\No_DR\20f86e068276.png",No Diabetic Retinopathy,No_DR,No Diabetic Retinopathy,0.0000
+"D:\Coding\diabetic-retinopathy\data\colored_images\Moderate\a4d41c495666.png",Diabetic Retinopathy,Moderate,Diabetic Retinopathy,1.0000
+"D:\Coding\diabetic-retinopathy\data\colored_images\No_DR\c6229222bf22.png",No Diabetic Retinopathy,No_DR,No Diabetic Retinopathy,0.0001
+"D:\Coding\diabetic-retinopathy\data\colored_images\No_DR\4926dea289f8.png",No Diabetic Retinopathy,No_DR,No Diabetic Retinopathy,0.0000
+"D:\Coding\diabetic-retinopathy\data\colored_images\Proliferate_DR\1638404f385c.png",Diabetic Retinopathy,Proliferate_DR,Diabetic Retinopathy,0.9998
+"D:\Coding\diabetic-retinopathy\data\colored_images\Moderate\9c088d2d1559.png",Diabetic Retinopathy,Moderate,Diabetic Retinopathy,1.0000
+"D:\Coding\diabetic-retinopathy\data\colored_images\No_DR\80c67efc8101.png",No Diabetic Retinopathy,No_DR,No Diabetic Retinopathy,0.0004
+"D:\Coding\diabetic-retinopathy\data\colored_images\Moderate\e34fa07bd64d.png",Diabetic Retinopathy,Moderate,Diabetic Retinopathy,1.0000
+"D:\Coding\diabetic-retinopathy\data\colored_images\No_DR\d6f36ec5564a.png",No Diabetic Retinopathy,No_DR,No Diabetic Retinopathy,0.0001
+"D:\Coding\diabetic-retinopathy\data\colored_images\Moderate\2967e578939f.png",Diabetic Retinopathy,Moderate,Diabetic Retinopathy,1.0000
+"D:\Coding\diabetic-retinopathy\data\colored_images\Severe\14e3f84445f7.png",Diabetic Retinopathy,Severe,Diabetic Retinopathy,1.0000
+"D:\Coding\diabetic-retinopathy\data\colored_images\No_DR\74211a2b6dcf.png",No Diabetic Retinopathy,No_DR,No Diabetic Retinopathy,0.0001
+"D:\Coding\diabetic-retinopathy\data\colored_images\No_DR\d78b7401096f.png",No Diabetic Retinopathy,No_DR,No Diabetic Retinopathy,0.0015
+"D:\Coding\diabetic-retinopathy\data\colored_images\Severe\8a9bef2fbd4e.png",Diabetic Retinopathy,Severe,Diabetic Retinopathy,1.0000
+"D:\Coding\diabetic-retinopathy\data\colored_images\No_DR\7179f85bfd6f.png",No Diabetic Retinopathy,No_DR,No Diabetic Retinopathy,0.0000
+"D:\Coding\diabetic-retinopathy\data\colored_images\No_DR\496155f71d0a.png",No Diabetic Retinopathy,No_DR,No Diabetic Retinopathy,0.0000
+"D:\Coding\diabetic-retinopathy\data\colored_images\No_DR\0231642cf1c2.png",No Diabetic Retinopathy,No_DR,No Diabetic Retinopathy,0.0000
+"D:\Coding\diabetic-retinopathy\data\colored_images\No_DR\e160a3b19911.png",No Diabetic Retinopathy,No_DR,No Diabetic Retinopathy,0.0000
+"D:\Coding\diabetic-retinopathy\data\colored_images\No_DR\705f508d1e42.png",No Diabetic Retinopathy,No_DR,No Diabetic Retinopathy,0.0095
+"D:\Coding\diabetic-retinopathy\data\colored_images\Mild\ca7140ecf389.png",Diabetic Retinopathy,Mild,Diabetic Retinopathy,0.9995
+"D:\Coding\diabetic-retinopathy\data\colored_images\Proliferate_DR\838c87c63422.png",Diabetic Retinopathy,Proliferate_DR,Diabetic Retinopathy,1.0000
+"D:\Coding\diabetic-retinopathy\data\colored_images\Moderate\97bf61736b86.png",Diabetic Retinopathy,Moderate,Diabetic Retinopathy,1.0000
+"D:\Coding\diabetic-retinopathy\data\colored_images\No_DR\9688c6ef5dc5.png",No Diabetic Retinopathy,No_DR,No Diabetic Retinopathy,0.0000
+"D:\Coding\diabetic-retinopathy\data\colored_images\No_DR\e907d23cce3d.png",No Diabetic Retinopathy,No_DR,No Diabetic Retinopathy,0.0001
+"D:\Coding\diabetic-retinopathy\data\colored_images\Proliferate_DR\e4730ddde408.png",Diabetic Retinopathy,Proliferate_DR,Diabetic Retinopathy,1.0000
+"D:\Coding\diabetic-retinopathy\data\colored_images\Mild\27e4c800a449.png",Diabetic Retinopathy,Mild,Diabetic Retinopathy,0.5334
+"D:\Coding\diabetic-retinopathy\data\colored_images\Moderate\4384fa687afa.png",Diabetic Retinopathy,Moderate,Diabetic Retinopathy,0.9998
+"D:\Coding\diabetic-retinopathy\data\colored_images\No_DR\82e5bc01f8a4.png",No Diabetic Retinopathy,No_DR,No Diabetic Retinopathy,0.0003
+"D:\Coding\diabetic-retinopathy\data\colored_images\Moderate\e06d3d4733f0.png",Diabetic Retinopathy,Moderate,Diabetic Retinopathy,1.0000
+"D:\Coding\diabetic-retinopathy\data\colored_images\Severe\0104b032c141.png",Diabetic Retinopathy,Severe,Diabetic Retinopathy,1.0000
+"D:\Coding\diabetic-retinopathy\data\colored_images\Severe\b019a49787c1.png",Diabetic Retinopathy,Severe,Diabetic Retinopathy,1.0000
+"D:\Coding\diabetic-retinopathy\data\colored_images\Moderate\bfd5c0e55420.png",Diabetic Retinopathy,Moderate,Diabetic Retinopathy,0.9670
+"D:\Coding\diabetic-retinopathy\data\colored_images\No_DR\f5c953bee7cd.png",No Diabetic Retinopathy,No_DR,No Diabetic Retinopathy,0.0067
+"D:\Coding\diabetic-retinopathy\data\colored_images\No_DR\58eb3809f456.png",No Diabetic Retinopathy,No_DR,No Diabetic Retinopathy,0.0001
+"D:\Coding\diabetic-retinopathy\data\colored_images\No_DR\84b472c49cfa.png",No Diabetic Retinopathy,No_DR,No Diabetic Retinopathy,0.0014
+"D:\Coding\diabetic-retinopathy\data\colored_images\Moderate\b8ac328009e0.png",Diabetic Retinopathy,Moderate,Diabetic Retinopathy,1.0000
+"D:\Coding\diabetic-retinopathy\data\colored_images\No_DR\6107a2e9f60e.png",No Diabetic Retinopathy,No_DR,No Diabetic Retinopathy,0.0011
+"D:\Coding\diabetic-retinopathy\data\colored_images\Mild\eed4afc8ec83.png",Diabetic Retinopathy,Mild,No Diabetic Retinopathy,0.1835
+"D:\Coding\diabetic-retinopathy\data\colored_images\No_DR\d4583e9525dc.png",No Diabetic Retinopathy,No_DR,No Diabetic Retinopathy,0.0000
+"D:\Coding\diabetic-retinopathy\data\colored_images\No_DR\06be1092a062.png",No Diabetic Retinopathy,No_DR,No Diabetic Retinopathy,0.0105
+"D:\Coding\diabetic-retinopathy\data\colored_images\No_DR\a8b637abd96b.png",No Diabetic Retinopathy,No_DR,No Diabetic Retinopathy,0.3592
+"D:\Coding\diabetic-retinopathy\data\colored_images\No_DR\5b2648ad455e.png",No Diabetic Retinopathy,No_DR,No Diabetic Retinopathy,0.0000
+"D:\Coding\diabetic-retinopathy\data\colored_images\Mild\194814669fee.png",Diabetic Retinopathy,Mild,Diabetic Retinopathy,0.9998
+"D:\Coding\diabetic-retinopathy\data\colored_images\No_DR\e3cd96cb094c.png",No Diabetic Retinopathy,No_DR,No Diabetic Retinopathy,0.0021
+"D:\Coding\diabetic-retinopathy\data\colored_images\No_DR\5f6db235c04d.png",No Diabetic Retinopathy,No_DR,No Diabetic Retinopathy,0.0000
+"D:\Coding\diabetic-retinopathy\data\colored_images\No_DR\6d9effbcde78.png",No Diabetic Retinopathy,No_DR,No Diabetic Retinopathy,0.0044
+"D:\Coding\diabetic-retinopathy\data\colored_images\Mild\382752f6694a.png",Diabetic Retinopathy,Mild,Diabetic Retinopathy,1.0000
+"D:\Coding\diabetic-retinopathy\data\colored_images\Moderate\a8e08e7fe016.png",Diabetic Retinopathy,Moderate,Diabetic Retinopathy,1.0000
+"D:\Coding\diabetic-retinopathy\data\colored_images\No_DR\4cde86044ad1.png",No Diabetic Retinopathy,No_DR,No Diabetic Retinopathy,0.0011
+"D:\Coding\diabetic-retinopathy\data\colored_images\No_DR\ef4121e9bb67.png",No Diabetic Retinopathy,No_DR,No Diabetic Retinopathy,0.0033
+"D:\Coding\diabetic-retinopathy\data\colored_images\Moderate\5e7630f8438e.png",Diabetic Retinopathy,Moderate,Diabetic Retinopathy,1.0000
+"D:\Coding\diabetic-retinopathy\data\colored_images\Proliferate_DR\1bf30c84bbad.png",Diabetic Retinopathy,Proliferate_DR,Diabetic Retinopathy,0.9998
+"D:\Coding\diabetic-retinopathy\data\colored_images\Severe\3f49f8d100e9.png",Diabetic Retinopathy,Severe,Diabetic Retinopathy,1.0000
+"D:\Coding\diabetic-retinopathy\data\colored_images\Proliferate_DR\d48178e4a49b.png",Diabetic Retinopathy,Proliferate_DR,Diabetic Retinopathy,0.9996
+"D:\Coding\diabetic-retinopathy\data\colored_images\Severe\19244004583f.png",Diabetic Retinopathy,Severe,Diabetic Retinopathy,1.0000
+"D:\Coding\diabetic-retinopathy\data\colored_images\Proliferate_DR\eaa0dfbd5024.png",Diabetic Retinopathy,Proliferate_DR,Diabetic Retinopathy,0.5311
+"D:\Coding\diabetic-retinopathy\data\colored_images\Moderate\58529a8638d0.png",Diabetic Retinopathy,Moderate,Diabetic Retinopathy,0.9982
+"D:\Coding\diabetic-retinopathy\data\colored_images\No_DR\9d62478042b6.png",No Diabetic Retinopathy,No_DR,Diabetic Retinopathy,0.9875
+"D:\Coding\diabetic-retinopathy\data\colored_images\Proliferate_DR\a81b06f50612.png",Diabetic Retinopathy,Proliferate_DR,Diabetic Retinopathy,1.0000
+"D:\Coding\diabetic-retinopathy\data\colored_images\Moderate\0afdfe5f422c.png",Diabetic Retinopathy,Moderate,Diabetic Retinopathy,1.0000
+"D:\Coding\diabetic-retinopathy\data\colored_images\Moderate\2cbfc6182ba2.png",Diabetic Retinopathy,Moderate,Diabetic Retinopathy,1.0000
+"D:\Coding\diabetic-retinopathy\data\colored_images\No_DR\454a944eb557.png",No Diabetic Retinopathy,No_DR,No Diabetic Retinopathy,0.0001
+"D:\Coding\diabetic-retinopathy\data\colored_images\Proliferate_DR\211518c46162.png",Diabetic Retinopathy,Proliferate_DR,Diabetic Retinopathy,0.9974
+"D:\Coding\diabetic-retinopathy\data\colored_images\No_DR\19b0e3c734f5.png",No Diabetic Retinopathy,No_DR,Diabetic Retinopathy,0.8026
+"D:\Coding\diabetic-retinopathy\data\colored_images\No_DR\e26bcae6c67b.png",No Diabetic Retinopathy,No_DR,No Diabetic Retinopathy,0.0164
+"D:\Coding\diabetic-retinopathy\data\colored_images\No_DR\a8854768549f.png",No Diabetic Retinopathy,No_DR,No Diabetic Retinopathy,0.0000
+"D:\Coding\diabetic-retinopathy\data\colored_images\No_DR\b2b7ccd34cbd.png",No Diabetic Retinopathy,No_DR,No Diabetic Retinopathy,0.0081
+"D:\Coding\diabetic-retinopathy\data\colored_images\Moderate\fa3e544a7401.png",Diabetic Retinopathy,Moderate,No Diabetic Retinopathy,0.2227
+"D:\Coding\diabetic-retinopathy\data\colored_images\Moderate\75a7bc945b7d.png",Diabetic Retinopathy,Moderate,Diabetic Retinopathy,1.0000
+"D:\Coding\diabetic-retinopathy\data\colored_images\Moderate\6f4e0538d1e4.png",Diabetic Retinopathy,Moderate,Diabetic Retinopathy,1.0000
+"D:\Coding\diabetic-retinopathy\data\colored_images\Moderate\9b32e8ef0ca0.png",Diabetic Retinopathy,Moderate,Diabetic Retinopathy,1.0000
+"D:\Coding\diabetic-retinopathy\data\colored_images\No_DR\3c28fd846b43.png",No Diabetic Retinopathy,No_DR,No Diabetic Retinopathy,0.0037
+"D:\Coding\diabetic-retinopathy\data\colored_images\Moderate\10eefba568dd.png",Diabetic Retinopathy,Moderate,Diabetic Retinopathy,0.9969
+"D:\Coding\diabetic-retinopathy\data\colored_images\No_DR\3ca12e02dd4e.png",No Diabetic Retinopathy,No_DR,No Diabetic Retinopathy,0.0001
+"D:\Coding\diabetic-retinopathy\data\colored_images\No_DR\3580a545016d.png",No Diabetic Retinopathy,No_DR,No Diabetic Retinopathy,0.0423
+"D:\Coding\diabetic-retinopathy\data\colored_images\No_DR\ce754234d760.png",No Diabetic Retinopathy,No_DR,No Diabetic Retinopathy,0.0000
+"D:\Coding\diabetic-retinopathy\data\colored_images\No_DR\cd8da43e3069.png",No Diabetic Retinopathy,No_DR,No Diabetic Retinopathy,0.0063
+"D:\Coding\diabetic-retinopathy\data\colored_images\Moderate\6cb98da77e3e.png",Diabetic Retinopathy,Moderate,Diabetic Retinopathy,1.0000
+"D:\Coding\diabetic-retinopathy\data\colored_images\No_DR\b7ce561a7328.png",No Diabetic Retinopathy,No_DR,No Diabetic Retinopathy,0.0001
+"D:\Coding\diabetic-retinopathy\data\colored_images\No_DR\d51c2153d151.png",No Diabetic Retinopathy,No_DR,No Diabetic Retinopathy,0.1676
+"D:\Coding\diabetic-retinopathy\data\colored_images\Moderate\9f4132bd6ed6.png",Diabetic Retinopathy,Moderate,Diabetic Retinopathy,0.9996
+"D:\Coding\diabetic-retinopathy\data\colored_images\Severe\6089fa333013.png",Diabetic Retinopathy,Severe,Diabetic Retinopathy,1.0000
+"D:\Coding\diabetic-retinopathy\data\colored_images\Moderate\ac720570dd0f.png",Diabetic Retinopathy,Moderate,Diabetic Retinopathy,1.0000
+"D:\Coding\diabetic-retinopathy\data\colored_images\Moderate\23175b7ef453.png",Diabetic Retinopathy,Moderate,Diabetic Retinopathy,1.0000
+"D:\Coding\diabetic-retinopathy\data\colored_images\No_DR\b3a994760537.png",No Diabetic Retinopathy,No_DR,No Diabetic Retinopathy,0.0005
+"D:\Coding\diabetic-retinopathy\data\colored_images\Moderate\a505981d1cab.png",Diabetic Retinopathy,Moderate,Diabetic Retinopathy,1.0000
+"D:\Coding\diabetic-retinopathy\data\colored_images\Moderate\4489d421e5aa.png",Diabetic Retinopathy,Moderate,Diabetic Retinopathy,0.9969
+"D:\Coding\diabetic-retinopathy\data\colored_images\No_DR\1e742358e0b9.png",No Diabetic Retinopathy,No_DR,No Diabetic Retinopathy,0.0051
+"D:\Coding\diabetic-retinopathy\data\colored_images\No_DR\ae5d31979f19.png",No Diabetic Retinopathy,No_DR,Diabetic Retinopathy,0.9999
+"D:\Coding\diabetic-retinopathy\data\colored_images\Moderate\e150935f66a6.png",Diabetic Retinopathy,Moderate,No Diabetic Retinopathy,0.0314
+"D:\Coding\diabetic-retinopathy\data\colored_images\Severe\2665f72e2dd3.png",Diabetic Retinopathy,Severe,Diabetic Retinopathy,1.0000
+"D:\Coding\diabetic-retinopathy\data\colored_images\Moderate\ee6e39319b39.png",Diabetic Retinopathy,Moderate,Diabetic Retinopathy,0.9998
+"D:\Coding\diabetic-retinopathy\data\colored_images\No_DR\e2c39ed0c941.png",No Diabetic Retinopathy,No_DR,No Diabetic Retinopathy,0.0062
+"D:\Coding\diabetic-retinopathy\data\colored_images\No_DR\54038e56131d.png",No Diabetic Retinopathy,No_DR,No Diabetic Retinopathy,0.0000
+"D:\Coding\diabetic-retinopathy\data\colored_images\Mild\0124dffecf29.png",Diabetic Retinopathy,Mild,Diabetic Retinopathy,0.9884
+"D:\Coding\diabetic-retinopathy\data\colored_images\Mild\101b9ebfc720.png",Diabetic Retinopathy,Mild,Diabetic Retinopathy,0.9990
+"D:\Coding\diabetic-retinopathy\data\colored_images\Moderate\d364423ec6f9.png",Diabetic Retinopathy,Moderate,Diabetic Retinopathy,1.0000
+"D:\Coding\diabetic-retinopathy\data\colored_images\No_DR\7ddcfcea7369.png",No Diabetic Retinopathy,No_DR,No Diabetic Retinopathy,0.0005
+"D:\Coding\diabetic-retinopathy\data\colored_images\No_DR\cfdbaef73a8b.png",No Diabetic Retinopathy,No_DR,No Diabetic Retinopathy,0.0000
+"D:\Coding\diabetic-retinopathy\data\colored_images\No_DR\7a42443ed106.png",No Diabetic Retinopathy,No_DR,No Diabetic Retinopathy,0.0201
+"D:\Coding\diabetic-retinopathy\data\colored_images\No_DR\a8263d248523.png",No Diabetic Retinopathy,No_DR,No Diabetic Retinopathy,0.0004
+"D:\Coding\diabetic-retinopathy\data\colored_images\Mild\fe674c2f73f5.png",Diabetic Retinopathy,Mild,Diabetic Retinopathy,0.9940
+"D:\Coding\diabetic-retinopathy\data\colored_images\No_DR\a06e5ac695ce.png",No Diabetic Retinopathy,No_DR,No Diabetic Retinopathy,0.0000
+"D:\Coding\diabetic-retinopathy\data\colored_images\No_DR\7c3747c0b2c3.png",No Diabetic Retinopathy,No_DR,No Diabetic Retinopathy,0.0001
+"D:\Coding\diabetic-retinopathy\data\colored_images\No_DR\76f3473df8a6.png",No Diabetic Retinopathy,No_DR,No Diabetic Retinopathy,0.0000
+"D:\Coding\diabetic-retinopathy\data\colored_images\No_DR\f4d3169b468a.png",No Diabetic Retinopathy,No_DR,No Diabetic Retinopathy,0.0264
+"D:\Coding\diabetic-retinopathy\data\colored_images\No_DR\e5f73f2855c0.png",No Diabetic Retinopathy,No_DR,No Diabetic Retinopathy,0.0002
+"D:\Coding\diabetic-retinopathy\data\colored_images\No_DR\b549af91bd30.png",No Diabetic Retinopathy,No_DR,No Diabetic Retinopathy,0.0112
+"D:\Coding\diabetic-retinopathy\data\colored_images\Moderate\13063d1bc4ea.png",Diabetic Retinopathy,Moderate,Diabetic Retinopathy,0.9994
+"D:\Coding\diabetic-retinopathy\data\colored_images\Moderate\73e83a07a16d.png",Diabetic Retinopathy,Moderate,Diabetic Retinopathy,0.9974
+"D:\Coding\diabetic-retinopathy\data\colored_images\No_DR\ca05f7e7801b.png",No Diabetic Retinopathy,No_DR,No Diabetic Retinopathy,0.1234
+"D:\Coding\diabetic-retinopathy\data\colored_images\Moderate\e265c870f9b3.png",Diabetic Retinopathy,Moderate,Diabetic Retinopathy,0.9962
+"D:\Coding\diabetic-retinopathy\data\colored_images\Moderate\cac40227d3b2.png",Diabetic Retinopathy,Moderate,Diabetic Retinopathy,1.0000
+"D:\Coding\diabetic-retinopathy\data\colored_images\Proliferate_DR\80964d8e0863.png",Diabetic Retinopathy,Proliferate_DR,Diabetic Retinopathy,0.9998
+"D:\Coding\diabetic-retinopathy\data\colored_images\No_DR\c38dec54a9f7.png",No Diabetic Retinopathy,No_DR,No Diabetic Retinopathy,0.2548
+"D:\Coding\diabetic-retinopathy\data\colored_images\Moderate\ee2c2a5f7d0e.png",Diabetic Retinopathy,Moderate,Diabetic Retinopathy,0.9975
+"D:\Coding\diabetic-retinopathy\data\colored_images\Moderate\2735be026d44.png",Diabetic Retinopathy,Moderate,Diabetic Retinopathy,1.0000
+"D:\Coding\diabetic-retinopathy\data\colored_images\No_DR\4beeca5cc859.png",No Diabetic Retinopathy,No_DR,No Diabetic Retinopathy,0.0000
+"D:\Coding\diabetic-retinopathy\data\colored_images\No_DR\5e505e25cd3e.png",No Diabetic Retinopathy,No_DR,No Diabetic Retinopathy,0.0000
+"D:\Coding\diabetic-retinopathy\data\colored_images\Moderate\d83c3efade75.png",Diabetic Retinopathy,Moderate,Diabetic Retinopathy,0.9996
+"D:\Coding\diabetic-retinopathy\data\colored_images\No_DR\b0b3b16fc305.png",No Diabetic Retinopathy,No_DR,No Diabetic Retinopathy,0.0062
+"D:\Coding\diabetic-retinopathy\data\colored_images\No_DR\92889b863ae6.png",No Diabetic Retinopathy,No_DR,No Diabetic Retinopathy,0.0001
+"D:\Coding\diabetic-retinopathy\data\colored_images\No_DR\ea6a53e54d0f.png",No Diabetic Retinopathy,No_DR,No Diabetic Retinopathy,0.0000
+"D:\Coding\diabetic-retinopathy\data\colored_images\Mild\17eff993386f.png",Diabetic Retinopathy,Mild,Diabetic Retinopathy,0.9992
+"D:\Coding\diabetic-retinopathy\data\colored_images\Mild\086d41d17da8.png",Diabetic Retinopathy,Mild,Diabetic Retinopathy,0.9923
+"D:\Coding\diabetic-retinopathy\data\colored_images\No_DR\35777eb7859d.png",No Diabetic Retinopathy,No_DR,No Diabetic Retinopathy,0.0017
+"D:\Coding\diabetic-retinopathy\data\colored_images\No_DR\c9e697117f3f.png",No Diabetic Retinopathy,No_DR,No Diabetic Retinopathy,0.0027
+"D:\Coding\diabetic-retinopathy\data\colored_images\No_DR\c80b0f27541a.png",No Diabetic Retinopathy,No_DR,No Diabetic Retinopathy,0.0000
+"D:\Coding\diabetic-retinopathy\data\colored_images\Mild\ca63fe4f4b52.png",Diabetic Retinopathy,Mild,Diabetic Retinopathy,1.0000
+"D:\Coding\diabetic-retinopathy\data\colored_images\No_DR\07596907347b.png",No Diabetic Retinopathy,No_DR,No Diabetic Retinopathy,0.0001
+"D:\Coding\diabetic-retinopathy\data\colored_images\No_DR\289a47dcbb82.png",No Diabetic Retinopathy,No_DR,No Diabetic Retinopathy,0.0002
+"D:\Coding\diabetic-retinopathy\data\colored_images\Moderate\5152bf091152.png",Diabetic Retinopathy,Moderate,Diabetic Retinopathy,0.9973
+"D:\Coding\diabetic-retinopathy\data\colored_images\No_DR\894a37fc3738.png",No Diabetic Retinopathy,No_DR,No Diabetic Retinopathy,0.0001
+"D:\Coding\diabetic-retinopathy\data\colored_images\Moderate\33e8e26a75d4.png",Diabetic Retinopathy,Moderate,Diabetic Retinopathy,0.9981
+"D:\Coding\diabetic-retinopathy\data\colored_images\Moderate\e65a2ff90494.png",Diabetic Retinopathy,Moderate,Diabetic Retinopathy,1.0000
+"D:\Coding\diabetic-retinopathy\data\colored_images\No_DR\542964865b1e.png",No Diabetic Retinopathy,No_DR,No Diabetic Retinopathy,0.0001
+"D:\Coding\diabetic-retinopathy\data\colored_images\No_DR\b72f59b85f7c.png",No Diabetic Retinopathy,No_DR,No Diabetic Retinopathy,0.0000
+"D:\Coding\diabetic-retinopathy\data\colored_images\No_DR\ef7eb85b75fc.png",No Diabetic Retinopathy,No_DR,No Diabetic Retinopathy,0.0004
+"D:\Coding\diabetic-retinopathy\data\colored_images\No_DR\ed648b9bcd95.png",No Diabetic Retinopathy,No_DR,No Diabetic Retinopathy,0.0008
+"D:\Coding\diabetic-retinopathy\data\colored_images\No_DR\bfa30ebf63a8.png",No Diabetic Retinopathy,No_DR,No Diabetic Retinopathy,0.0002
+"D:\Coding\diabetic-retinopathy\data\colored_images\Mild\01b3aed3ed4c.png",Diabetic Retinopathy,Mild,Diabetic Retinopathy,0.9978
+"D:\Coding\diabetic-retinopathy\data\colored_images\Moderate\44c869174e3a.png",Diabetic Retinopathy,Moderate,Diabetic Retinopathy,0.9999
+"D:\Coding\diabetic-retinopathy\data\colored_images\Severe\687759336b0d.png",Diabetic Retinopathy,Severe,Diabetic Retinopathy,1.0000
+"D:\Coding\diabetic-retinopathy\data\colored_images\No_DR\d8da9de62743.png",No Diabetic Retinopathy,No_DR,No Diabetic Retinopathy,0.1642
+"D:\Coding\diabetic-retinopathy\data\colored_images\No_DR\d774692d9919.png",No Diabetic Retinopathy,No_DR,No Diabetic Retinopathy,0.0002
+"D:\Coding\diabetic-retinopathy\data\colored_images\No_DR\13073f075a56.png",No Diabetic Retinopathy,No_DR,No Diabetic Retinopathy,0.0014
+"D:\Coding\diabetic-retinopathy\data\colored_images\Moderate\8acffaf1f4b9.png",Diabetic Retinopathy,Moderate,Diabetic Retinopathy,1.0000
+"D:\Coding\diabetic-retinopathy\data\colored_images\No_DR\d881c04f01fe.png",No Diabetic Retinopathy,No_DR,No Diabetic Retinopathy,0.1285
+"D:\Coding\diabetic-retinopathy\data\colored_images\No_DR\3b9817a39adf.png",No Diabetic Retinopathy,No_DR,No Diabetic Retinopathy,0.0002
+"D:\Coding\diabetic-retinopathy\data\colored_images\Mild\0dc031c94225.png",Diabetic Retinopathy,Mild,Diabetic Retinopathy,0.9628
+"D:\Coding\diabetic-retinopathy\data\colored_images\Mild\1b329a127307.png",Diabetic Retinopathy,Mild,No Diabetic Retinopathy,0.0132
+"D:\Coding\diabetic-retinopathy\data\colored_images\No_DR\8185ce1cdcef.png",No Diabetic Retinopathy,No_DR,No Diabetic Retinopathy,0.0000
+"D:\Coding\diabetic-retinopathy\data\colored_images\Mild\05a5183c92d0.png",Diabetic Retinopathy,Mild,Diabetic Retinopathy,0.9998
+"D:\Coding\diabetic-retinopathy\data\colored_images\No_DR\4dd14c380696.png",No Diabetic Retinopathy,No_DR,No Diabetic Retinopathy,0.0060
+"D:\Coding\diabetic-retinopathy\data\colored_images\No_DR\f580566e27f5.png",No Diabetic Retinopathy,No_DR,No Diabetic Retinopathy,0.0002
+"D:\Coding\diabetic-retinopathy\data\colored_images\No_DR\f066db7a2efe.png",No Diabetic Retinopathy,No_DR,Diabetic Retinopathy,0.9667
+"D:\Coding\diabetic-retinopathy\data\colored_images\Mild\31cb39681f6a.png",Diabetic Retinopathy,Mild,Diabetic Retinopathy,0.9336
+"D:\Coding\diabetic-retinopathy\data\colored_images\No_DR\a1b28bcbce00.png",No Diabetic Retinopathy,No_DR,No Diabetic Retinopathy,0.0007
+"D:\Coding\diabetic-retinopathy\data\colored_images\No_DR\da9fe02dead3.png",No Diabetic Retinopathy,No_DR,No Diabetic Retinopathy,0.0038
+"D:\Coding\diabetic-retinopathy\data\colored_images\Moderate\38487e1a5b1f.png",Diabetic Retinopathy,Moderate,Diabetic Retinopathy,1.0000
+"D:\Coding\diabetic-retinopathy\data\colored_images\Severe\24b87f744598.png",Diabetic Retinopathy,Severe,Diabetic Retinopathy,1.0000
+"D:\Coding\diabetic-retinopathy\data\colored_images\Moderate\f2ee81781411.png",Diabetic Retinopathy,Moderate,Diabetic Retinopathy,1.0000
+"D:\Coding\diabetic-retinopathy\data\colored_images\Moderate\89ee1fa16f90.png",Diabetic Retinopathy,Moderate,Diabetic Retinopathy,1.0000
+"D:\Coding\diabetic-retinopathy\data\colored_images\Moderate\e10190a9d52f.png",Diabetic Retinopathy,Moderate,Diabetic Retinopathy,0.9998
+"D:\Coding\diabetic-retinopathy\data\colored_images\No_DR\7831ce1d895e.png",No Diabetic Retinopathy,No_DR,No Diabetic Retinopathy,0.0000
+"D:\Coding\diabetic-retinopathy\data\colored_images\No_DR\6a57a3db3eff.png",No Diabetic Retinopathy,No_DR,No Diabetic Retinopathy,0.0002
+"D:\Coding\diabetic-retinopathy\data\colored_images\No_DR\22d843b2bbd1.png",No Diabetic Retinopathy,No_DR,No Diabetic Retinopathy,0.0002
+"D:\Coding\diabetic-retinopathy\data\colored_images\No_DR\3ca8be3b40d6.png",No Diabetic Retinopathy,No_DR,No Diabetic Retinopathy,0.0102
+"D:\Coding\diabetic-retinopathy\data\colored_images\Proliferate_DR\cc3d2e961768.png",Diabetic Retinopathy,Proliferate_DR,Diabetic Retinopathy,1.0000
+"D:\Coding\diabetic-retinopathy\data\colored_images\No_DR\540e4973829e.png",No Diabetic Retinopathy,No_DR,No Diabetic Retinopathy,0.0006
+"D:\Coding\diabetic-retinopathy\data\colored_images\Moderate\0dbaa09a458c.png",Diabetic Retinopathy,Moderate,Diabetic Retinopathy,1.0000
+"D:\Coding\diabetic-retinopathy\data\colored_images\Moderate\196e6a186452.png",Diabetic Retinopathy,Moderate,Diabetic Retinopathy,1.0000
+"D:\Coding\diabetic-retinopathy\data\colored_images\Moderate\a4359815f152.png",Diabetic Retinopathy,Moderate,Diabetic Retinopathy,0.9992
+"D:\Coding\diabetic-retinopathy\data\colored_images\No_DR\0e43c8298fc0.png",No Diabetic Retinopathy,No_DR,No Diabetic Retinopathy,0.0000
+"D:\Coding\diabetic-retinopathy\data\colored_images\Proliferate_DR\2fde69f20585.png",Diabetic Retinopathy,Proliferate_DR,Diabetic Retinopathy,1.0000
+"D:\Coding\diabetic-retinopathy\data\colored_images\No_DR\4d3de40ced3a.png",No Diabetic Retinopathy,No_DR,No Diabetic Retinopathy,0.0000
+"D:\Coding\diabetic-retinopathy\data\colored_images\Proliferate_DR\d51b3fe0fa1b.png",Diabetic Retinopathy,Proliferate_DR,Diabetic Retinopathy,1.0000
+"D:\Coding\diabetic-retinopathy\data\colored_images\Moderate\1f4bf8e28b41.png",Diabetic Retinopathy,Moderate,Diabetic Retinopathy,0.9748
+"D:\Coding\diabetic-retinopathy\data\colored_images\Moderate\8d62ba9cb22a.png",Diabetic Retinopathy,Moderate,Diabetic Retinopathy,0.9966
+"D:\Coding\diabetic-retinopathy\data\colored_images\Moderate\a21b37719f9b.png",Diabetic Retinopathy,Moderate,Diabetic Retinopathy,1.0000
+"D:\Coding\diabetic-retinopathy\data\colored_images\No_DR\f252046c0fe6.png",No Diabetic Retinopathy,No_DR,Diabetic Retinopathy,0.9562
+"D:\Coding\diabetic-retinopathy\data\colored_images\No_DR\6f3b62e5b7f5.png",No Diabetic Retinopathy,No_DR,No Diabetic Retinopathy,0.0000
+"D:\Coding\diabetic-retinopathy\data\colored_images\No_DR\bc7bf19b84e3.png",No Diabetic Retinopathy,No_DR,No Diabetic Retinopathy,0.0007
+"D:\Coding\diabetic-retinopathy\data\colored_images\Moderate\23d7ca170bdb.png",Diabetic Retinopathy,Moderate,Diabetic Retinopathy,0.9992
+"D:\Coding\diabetic-retinopathy\data\colored_images\No_DR\5b994ff78547.png",No Diabetic Retinopathy,No_DR,No Diabetic Retinopathy,0.0723
+"D:\Coding\diabetic-retinopathy\data\colored_images\Proliferate_DR\8bed09514c3b.png",Diabetic Retinopathy,Proliferate_DR,Diabetic Retinopathy,1.0000
+"D:\Coding\diabetic-retinopathy\data\colored_images\No_DR\0790515cf5af.png",No Diabetic Retinopathy,No_DR,No Diabetic Retinopathy,0.0060
+"D:\Coding\diabetic-retinopathy\data\colored_images\No_DR\f02956bd7c50.png",No Diabetic Retinopathy,No_DR,No Diabetic Retinopathy,0.0000
+"D:\Coding\diabetic-retinopathy\data\colored_images\Proliferate_DR\3810040096cb.png",Diabetic Retinopathy,Proliferate_DR,Diabetic Retinopathy,0.9995
+"D:\Coding\diabetic-retinopathy\data\colored_images\Severe\42cc993f23a9.png",Diabetic Retinopathy,Severe,Diabetic Retinopathy,0.9993
+"D:\Coding\diabetic-retinopathy\data\colored_images\No_DR\1df0a4c23c95.png",No Diabetic Retinopathy,No_DR,No Diabetic Retinopathy,0.0001
+"D:\Coding\diabetic-retinopathy\data\colored_images\Moderate\c7e827fc7f41.png",Diabetic Retinopathy,Moderate,Diabetic Retinopathy,1.0000
+"D:\Coding\diabetic-retinopathy\data\colored_images\No_DR\9ac41b9a809e.png",No Diabetic Retinopathy,No_DR,No Diabetic Retinopathy,0.0413
+"D:\Coding\diabetic-retinopathy\data\colored_images\No_DR\3f44d749cd0b.png",No Diabetic Retinopathy,No_DR,No Diabetic Retinopathy,0.4853
+"D:\Coding\diabetic-retinopathy\data\colored_images\Moderate\ba2624883599.png",Diabetic Retinopathy,Moderate,Diabetic Retinopathy,0.9996
+"D:\Coding\diabetic-retinopathy\data\colored_images\No_DR\d7e5fe5245e0.png",No Diabetic Retinopathy,No_DR,Diabetic Retinopathy,0.9978
+"D:\Coding\diabetic-retinopathy\data\colored_images\No_DR\b21abe5d9722.png",No Diabetic Retinopathy,No_DR,No Diabetic Retinopathy,0.0004
+"D:\Coding\diabetic-retinopathy\data\colored_images\Moderate\261c6bd63bff.png",Diabetic Retinopathy,Moderate,Diabetic Retinopathy,0.9984
+"D:\Coding\diabetic-retinopathy\data\colored_images\No_DR\fbdc796290d4.png",No Diabetic Retinopathy,No_DR,No Diabetic Retinopathy,0.0000
+"D:\Coding\diabetic-retinopathy\data\colored_images\No_DR\18cde9649e90.png",No Diabetic Retinopathy,No_DR,No Diabetic Retinopathy,0.0000
+"D:\Coding\diabetic-retinopathy\data\colored_images\No_DR\8dafa62f9322.png",No Diabetic Retinopathy,No_DR,No Diabetic Retinopathy,0.0003
+"D:\Coding\diabetic-retinopathy\data\colored_images\Moderate\f3b6b7ca1eb1.png",Diabetic Retinopathy,Moderate,Diabetic Retinopathy,0.9999
+"D:\Coding\diabetic-retinopathy\data\colored_images\Moderate\c8a3eb9a5b52.png",Diabetic Retinopathy,Moderate,Diabetic Retinopathy,1.0000
+"D:\Coding\diabetic-retinopathy\data\colored_images\No_DR\77a1f1398fdb.png",No Diabetic Retinopathy,No_DR,No Diabetic Retinopathy,0.0021
+"D:\Coding\diabetic-retinopathy\data\colored_images\Moderate\0da09e3ce8f1.png",Diabetic Retinopathy,Moderate,Diabetic Retinopathy,1.0000
+"D:\Coding\diabetic-retinopathy\data\colored_images\Moderate\f61bf44c677c.png",Diabetic Retinopathy,Moderate,Diabetic Retinopathy,0.9999
+"D:\Coding\diabetic-retinopathy\data\colored_images\Proliferate_DR\6c3745a222da.png",Diabetic Retinopathy,Proliferate_DR,Diabetic Retinopathy,0.7799
+"D:\Coding\diabetic-retinopathy\data\colored_images\Moderate\d18aea8238a0.png",Diabetic Retinopathy,Moderate,Diabetic Retinopathy,1.0000
+"D:\Coding\diabetic-retinopathy\data\colored_images\No_DR\fdbc252813b1.png",No Diabetic Retinopathy,No_DR,No Diabetic Retinopathy,0.0001
+"D:\Coding\diabetic-retinopathy\data\colored_images\Moderate\c3e02d4a1798.png",Diabetic Retinopathy,Moderate,Diabetic Retinopathy,0.9999
+"D:\Coding\diabetic-retinopathy\data\colored_images\No_DR\5d6239c0fd39.png",No Diabetic Retinopathy,No_DR,No Diabetic Retinopathy,0.0024
+"D:\Coding\diabetic-retinopathy\data\colored_images\No_DR\3bf2deaa5ef0.png",No Diabetic Retinopathy,No_DR,No Diabetic Retinopathy,0.0001
+"D:\Coding\diabetic-retinopathy\data\colored_images\Moderate\6810410187a0.png",Diabetic Retinopathy,Moderate,Diabetic Retinopathy,0.9998
+"D:\Coding\diabetic-retinopathy\data\colored_images\Moderate\921433215353.png",Diabetic Retinopathy,Moderate,Diabetic Retinopathy,1.0000
+"D:\Coding\diabetic-retinopathy\data\colored_images\Moderate\2463bb04ebc3.png",Diabetic Retinopathy,Moderate,Diabetic Retinopathy,1.0000
+"D:\Coding\diabetic-retinopathy\data\colored_images\No_DR\e1ab92228e60.png",No Diabetic Retinopathy,No_DR,Diabetic Retinopathy,0.5885
+"D:\Coding\diabetic-retinopathy\data\colored_images\No_DR\f0a2dc580009.png",No Diabetic Retinopathy,No_DR,No Diabetic Retinopathy,0.0003
+"D:\Coding\diabetic-retinopathy\data\colored_images\No_DR\cd314653a4d8.png",No Diabetic Retinopathy,No_DR,No Diabetic Retinopathy,0.0000
+"D:\Coding\diabetic-retinopathy\data\colored_images\Proliferate_DR\d85ea1220a03.png",Diabetic Retinopathy,Proliferate_DR,Diabetic Retinopathy,0.9714
+"D:\Coding\diabetic-retinopathy\data\colored_images\Moderate\fc4d69128e7c.png",Diabetic Retinopathy,Moderate,Diabetic Retinopathy,1.0000
+"D:\Coding\diabetic-retinopathy\data\colored_images\Moderate\869bbd3170cc.png",Diabetic Retinopathy,Moderate,Diabetic Retinopathy,1.0000
+"D:\Coding\diabetic-retinopathy\data\colored_images\Moderate\aef9016557ca.png",Diabetic Retinopathy,Moderate,Diabetic Retinopathy,1.0000
+"D:\Coding\diabetic-retinopathy\data\colored_images\Severe\e76a9cbb2a8c.png",Diabetic Retinopathy,Severe,Diabetic Retinopathy,1.0000
+"D:\Coding\diabetic-retinopathy\data\colored_images\No_DR\cb02bb47fdc5.png",No Diabetic Retinopathy,No_DR,Diabetic Retinopathy,0.9996
+"D:\Coding\diabetic-retinopathy\data\colored_images\No_DR\d807c53c1399.png",No Diabetic Retinopathy,No_DR,Diabetic Retinopathy,0.6746
+"D:\Coding\diabetic-retinopathy\data\colored_images\Severe\f576e45d1da2.png",Diabetic Retinopathy,Severe,Diabetic Retinopathy,1.0000
+"D:\Coding\diabetic-retinopathy\data\colored_images\Moderate\91cbe1c775ef.png",Diabetic Retinopathy,Moderate,Diabetic Retinopathy,0.9937
+"D:\Coding\diabetic-retinopathy\data\colored_images\Mild\cd5714db652d.png",Diabetic Retinopathy,Mild,Diabetic Retinopathy,1.0000
+"D:\Coding\diabetic-retinopathy\data\colored_images\Severe\f080a22008be.png",Diabetic Retinopathy,Severe,Diabetic Retinopathy,1.0000
+"D:\Coding\diabetic-retinopathy\data\colored_images\No_DR\e2265c383348.png",No Diabetic Retinopathy,No_DR,No Diabetic Retinopathy,0.0000
+"D:\Coding\diabetic-retinopathy\data\colored_images\No_DR\aebe87a423c8.png",No Diabetic Retinopathy,No_DR,No Diabetic Retinopathy,0.0000
+"D:\Coding\diabetic-retinopathy\data\colored_images\No_DR\0fe31196e0e8.png",No Diabetic Retinopathy,No_DR,No Diabetic Retinopathy,0.0288
+"D:\Coding\diabetic-retinopathy\data\colored_images\No_DR\e03a74e7d74f.png",No Diabetic Retinopathy,No_DR,No Diabetic Retinopathy,0.0001
+"D:\Coding\diabetic-retinopathy\data\colored_images\Proliferate_DR\65c958379680.png",Diabetic Retinopathy,Proliferate_DR,Diabetic Retinopathy,1.0000
+"D:\Coding\diabetic-retinopathy\data\colored_images\No_DR\e1b8acb1cea1.png",No Diabetic Retinopathy,No_DR,No Diabetic Retinopathy,0.0485
+"D:\Coding\diabetic-retinopathy\data\colored_images\Moderate\ffcf7b45f213.png",Diabetic Retinopathy,Moderate,Diabetic Retinopathy,1.0000
+"D:\Coding\diabetic-retinopathy\data\colored_images\Moderate\3a61e690f4bb.png",Diabetic Retinopathy,Moderate,Diabetic Retinopathy,1.0000
+"D:\Coding\diabetic-retinopathy\data\colored_images\No_DR\8c84e96d9b01.png",No Diabetic Retinopathy,No_DR,No Diabetic Retinopathy,0.0005
+"D:\Coding\diabetic-retinopathy\data\colored_images\No_DR\bdf47b9f10c4.png",No Diabetic Retinopathy,No_DR,No Diabetic Retinopathy,0.0019
+"D:\Coding\diabetic-retinopathy\data\colored_images\No_DR\6b91e99c9408.png",No Diabetic Retinopathy,No_DR,No Diabetic Retinopathy,0.0000
+"D:\Coding\diabetic-retinopathy\data\colored_images\Moderate\3d3e288d490e.png",Diabetic Retinopathy,Moderate,Diabetic Retinopathy,1.0000
+"D:\Coding\diabetic-retinopathy\data\colored_images\No_DR\5288f7441f64.png",No Diabetic Retinopathy,No_DR,No Diabetic Retinopathy,0.0053
+"D:\Coding\diabetic-retinopathy\data\colored_images\No_DR\005b95c28852.png",No Diabetic Retinopathy,No_DR,No Diabetic Retinopathy,0.0098
+"D:\Coding\diabetic-retinopathy\data\colored_images\Mild\4aa07d720638.png",Diabetic Retinopathy,Mild,Diabetic Retinopathy,0.9915
+"D:\Coding\diabetic-retinopathy\data\colored_images\No_DR\43f22d1be8dd.png",No Diabetic Retinopathy,No_DR,No Diabetic Retinopathy,0.0000
+"D:\Coding\diabetic-retinopathy\data\colored_images\No_DR\8e4a354e3da2.png",No Diabetic Retinopathy,No_DR,No Diabetic Retinopathy,0.0000
+"D:\Coding\diabetic-retinopathy\data\colored_images\Moderate\a9d0c900b6a9.png",Diabetic Retinopathy,Moderate,Diabetic Retinopathy,1.0000
+"D:\Coding\diabetic-retinopathy\data\colored_images\Severe\e1fb532f55df.png",Diabetic Retinopathy,Severe,Diabetic Retinopathy,1.0000
+"D:\Coding\diabetic-retinopathy\data\colored_images\No_DR\99240ee00485.png",No Diabetic Retinopathy,No_DR,No Diabetic Retinopathy,0.0021
+"D:\Coding\diabetic-retinopathy\data\colored_images\Moderate\144a1a426137.png",Diabetic Retinopathy,Moderate,No Diabetic Retinopathy,0.0669
+"D:\Coding\diabetic-retinopathy\data\colored_images\No_DR\973b0facfa9b.png",No Diabetic Retinopathy,No_DR,No Diabetic Retinopathy,0.0007
+"D:\Coding\diabetic-retinopathy\data\colored_images\Moderate\a62ea0043aa7.png",Diabetic Retinopathy,Moderate,Diabetic Retinopathy,1.0000
+"D:\Coding\diabetic-retinopathy\data\colored_images\No_DR\d6f6bdfd8011.png",No Diabetic Retinopathy,No_DR,No Diabetic Retinopathy,0.0000
+"D:\Coding\diabetic-retinopathy\data\colored_images\No_DR\3f0d3629d69e.png",No Diabetic Retinopathy,No_DR,No Diabetic Retinopathy,0.0000
+"D:\Coding\diabetic-retinopathy\data\colored_images\No_DR\04579e31e4be.png",No Diabetic Retinopathy,No_DR,No Diabetic Retinopathy,0.0026
+"D:\Coding\diabetic-retinopathy\data\colored_images\Mild\4f7755e74a9e.png",Diabetic Retinopathy,Mild,Diabetic Retinopathy,0.9999
+"D:\Coding\diabetic-retinopathy\data\colored_images\Moderate\8d7bb0649a02.png",Diabetic Retinopathy,Moderate,Diabetic Retinopathy,0.9990
+"D:\Coding\diabetic-retinopathy\data\colored_images\Proliferate_DR\8f318a978844.png",Diabetic Retinopathy,Proliferate_DR,Diabetic Retinopathy,1.0000
+"D:\Coding\diabetic-retinopathy\data\colored_images\No_DR\94b9ccc73bb9.png",No Diabetic Retinopathy,No_DR,No Diabetic Retinopathy,0.0000
+"D:\Coding\diabetic-retinopathy\data\colored_images\Moderate\e6a6acf7fca1.png",Diabetic Retinopathy,Moderate,Diabetic Retinopathy,0.9952
+"D:\Coding\diabetic-retinopathy\data\colored_images\Moderate\f5e9a307288c.png",Diabetic Retinopathy,Moderate,Diabetic Retinopathy,1.0000
+"D:\Coding\diabetic-retinopathy\data\colored_images\Proliferate_DR\3ac3fbfca7d4.png",Diabetic Retinopathy,Proliferate_DR,Diabetic Retinopathy,1.0000
+"D:\Coding\diabetic-retinopathy\data\colored_images\Moderate\c252da9b41d8.png",Diabetic Retinopathy,Moderate,Diabetic Retinopathy,1.0000
+"D:\Coding\diabetic-retinopathy\data\colored_images\No_DR\f7defe70afc3.png",No Diabetic Retinopathy,No_DR,No Diabetic Retinopathy,0.0000
+"D:\Coding\diabetic-retinopathy\data\colored_images\No_DR\e68746d426b2.png",No Diabetic Retinopathy,No_DR,No Diabetic Retinopathy,0.0016
+"D:\Coding\diabetic-retinopathy\data\colored_images\Moderate\3a122851e526.png",Diabetic Retinopathy,Moderate,Diabetic Retinopathy,1.0000
+"D:\Coding\diabetic-retinopathy\data\colored_images\Moderate\d1f1ea894da1.png",Diabetic Retinopathy,Moderate,Diabetic Retinopathy,0.9999
+"D:\Coding\diabetic-retinopathy\data\colored_images\No_DR\9c6512166557.png",No Diabetic Retinopathy,No_DR,No Diabetic Retinopathy,0.0006
+"D:\Coding\diabetic-retinopathy\data\colored_images\No_DR\4faf4063db8c.png",No Diabetic Retinopathy,No_DR,No Diabetic Retinopathy,0.0058
+"D:\Coding\diabetic-retinopathy\data\colored_images\No_DR\9e5737f771c3.png",No Diabetic Retinopathy,No_DR,No Diabetic Retinopathy,0.0000
+"D:\Coding\diabetic-retinopathy\data\colored_images\Moderate\709784f7fcc2.png",Diabetic Retinopathy,Moderate,Diabetic Retinopathy,1.0000
+"D:\Coding\diabetic-retinopathy\data\colored_images\No_DR\263d8851e33b.png",No Diabetic Retinopathy,No_DR,No Diabetic Retinopathy,0.0000
+"D:\Coding\diabetic-retinopathy\data\colored_images\Moderate\d94e10f42861.png",Diabetic Retinopathy,Moderate,Diabetic Retinopathy,1.0000
+"D:\Coding\diabetic-retinopathy\data\colored_images\Moderate\475c7ded0f7a.png",Diabetic Retinopathy,Moderate,Diabetic Retinopathy,0.9979
+"D:\Coding\diabetic-retinopathy\data\colored_images\Moderate\fba493e17448.png",Diabetic Retinopathy,Moderate,Diabetic Retinopathy,1.0000
+"D:\Coding\diabetic-retinopathy\data\colored_images\No_DR\ca2b54b95ade.png",No Diabetic Retinopathy,No_DR,No Diabetic Retinopathy,0.0003
+"D:\Coding\diabetic-retinopathy\data\colored_images\Moderate\7a0cff4c24b2.png",Diabetic Retinopathy,Moderate,Diabetic Retinopathy,1.0000
+"D:\Coding\diabetic-retinopathy\data\colored_images\No_DR\ad312ca98202.png",No Diabetic Retinopathy,No_DR,No Diabetic Retinopathy,0.0341
+"D:\Coding\diabetic-retinopathy\data\colored_images\No_DR\606daaf0bfc7.png",No Diabetic Retinopathy,No_DR,No Diabetic Retinopathy,0.0144
+"D:\Coding\diabetic-retinopathy\data\colored_images\Moderate\8a67f1efa315.png",Diabetic Retinopathy,Moderate,Diabetic Retinopathy,1.0000
+"D:\Coding\diabetic-retinopathy\data\colored_images\Mild\a28bfb772f50.png",Diabetic Retinopathy,Mild,Diabetic Retinopathy,0.9990
+"D:\Coding\diabetic-retinopathy\data\colored_images\No_DR\75369248dba0.png",No Diabetic Retinopathy,No_DR,No Diabetic Retinopathy,0.0024
+"D:\Coding\diabetic-retinopathy\data\colored_images\No_DR\a45c30da0c72.png",No Diabetic Retinopathy,No_DR,No Diabetic Retinopathy,0.0049
+"D:\Coding\diabetic-retinopathy\data\colored_images\No_DR\7f2cce721e19.png",No Diabetic Retinopathy,No_DR,No Diabetic Retinopathy,0.2114
+"D:\Coding\diabetic-retinopathy\data\colored_images\Mild\38e0e28d35d3.png",Diabetic Retinopathy,Mild,No Diabetic Retinopathy,0.0061
+"D:\Coding\diabetic-retinopathy\data\colored_images\No_DR\d26bb2ed6e71.png",No Diabetic Retinopathy,No_DR,No Diabetic Retinopathy,0.0000
+"D:\Coding\diabetic-retinopathy\data\colored_images\No_DR\c9c563864ab1.png",No Diabetic Retinopathy,No_DR,No Diabetic Retinopathy,0.0000
+"D:\Coding\diabetic-retinopathy\data\colored_images\Moderate\82f2784ead76.png",Diabetic Retinopathy,Moderate,Diabetic Retinopathy,1.0000
+"D:\Coding\diabetic-retinopathy\data\colored_images\Moderate\3b9c1f42c2f2.png",Diabetic Retinopathy,Moderate,Diabetic Retinopathy,1.0000
+"D:\Coding\diabetic-retinopathy\data\colored_images\Moderate\1411c8ab7161.png",Diabetic Retinopathy,Moderate,Diabetic Retinopathy,1.0000
+"D:\Coding\diabetic-retinopathy\data\colored_images\Mild\92d9e9f08709.png",Diabetic Retinopathy,Mild,Diabetic Retinopathy,1.0000
+"D:\Coding\diabetic-retinopathy\data\colored_images\Moderate\032d7b0b4bf6.png",Diabetic Retinopathy,Moderate,Diabetic Retinopathy,1.0000
+"D:\Coding\diabetic-retinopathy\data\colored_images\Mild\04ac765f91a1.png",Diabetic Retinopathy,Mild,Diabetic Retinopathy,0.9926
+"D:\Coding\diabetic-retinopathy\data\colored_images\No_DR\10f6ef37fe43.png",No Diabetic Retinopathy,No_DR,No Diabetic Retinopathy,0.0024
+"D:\Coding\diabetic-retinopathy\data\colored_images\No_DR\6d4f6c9a8406.png",No Diabetic Retinopathy,No_DR,No Diabetic Retinopathy,0.0024
+"D:\Coding\diabetic-retinopathy\data\colored_images\Moderate\51405d042000.png",Diabetic Retinopathy,Moderate,Diabetic Retinopathy,1.0000
+"D:\Coding\diabetic-retinopathy\data\colored_images\Moderate\1269ab57c2e6.png",Diabetic Retinopathy,Moderate,Diabetic Retinopathy,0.9997
+"D:\Coding\diabetic-retinopathy\data\colored_images\No_DR\d436c06f0490.png",No Diabetic Retinopathy,No_DR,No Diabetic Retinopathy,0.0620
+"D:\Coding\diabetic-retinopathy\data\colored_images\Moderate\ea1d045f9fea.png",Diabetic Retinopathy,Moderate,Diabetic Retinopathy,0.9987
+"D:\Coding\diabetic-retinopathy\data\colored_images\Moderate\69df7ade0575.png",Diabetic Retinopathy,Moderate,Diabetic Retinopathy,0.9997
+"D:\Coding\diabetic-retinopathy\data\colored_images\Proliferate_DR\702de9dcde32.png",Diabetic Retinopathy,Proliferate_DR,Diabetic Retinopathy,0.9798
+"D:\Coding\diabetic-retinopathy\data\colored_images\No_DR\4b6895d0cf8d.png",No Diabetic Retinopathy,No_DR,No Diabetic Retinopathy,0.0232
+"D:\Coding\diabetic-retinopathy\data\colored_images\Proliferate_DR\84c663f39632.png",Diabetic Retinopathy,Proliferate_DR,Diabetic Retinopathy,0.9992
+"D:\Coding\diabetic-retinopathy\data\colored_images\Mild\89ed6a0dd53f.png",Diabetic Retinopathy,Mild,Diabetic Retinopathy,1.0000
+"D:\Coding\diabetic-retinopathy\data\colored_images\Moderate\b033ab4fb723.png",Diabetic Retinopathy,Moderate,Diabetic Retinopathy,1.0000
+"D:\Coding\diabetic-retinopathy\data\colored_images\Mild\c1ebe785503a.png",Diabetic Retinopathy,Mild,Diabetic Retinopathy,0.9999
+"D:\Coding\diabetic-retinopathy\data\colored_images\No_DR\c2f3281cf528.png",No Diabetic Retinopathy,No_DR,No Diabetic Retinopathy,0.0002
+"D:\Coding\diabetic-retinopathy\data\colored_images\Proliferate_DR\f03d3c4ce7fb.png",Diabetic Retinopathy,Proliferate_DR,Diabetic Retinopathy,0.9994
+"D:\Coding\diabetic-retinopathy\data\colored_images\No_DR\bd375ba756b1.png",No Diabetic Retinopathy,No_DR,No Diabetic Retinopathy,0.0001
+"D:\Coding\diabetic-retinopathy\data\colored_images\Mild\8676427e4625.png",Diabetic Retinopathy,Mild,Diabetic Retinopathy,0.9995
+"D:\Coding\diabetic-retinopathy\data\colored_images\Moderate\599b89048034.png",Diabetic Retinopathy,Moderate,Diabetic Retinopathy,0.9999
+"D:\Coding\diabetic-retinopathy\data\colored_images\No_DR\f4c7ae514c54.png",No Diabetic Retinopathy,No_DR,No Diabetic Retinopathy,0.0000
+"D:\Coding\diabetic-retinopathy\data\colored_images\No_DR\1eee55494271.png",No Diabetic Retinopathy,No_DR,No Diabetic Retinopathy,0.0000
+"D:\Coding\diabetic-retinopathy\data\colored_images\Proliferate_DR\3206171db5be.png",Diabetic Retinopathy,Proliferate_DR,Diabetic Retinopathy,0.9999
+"D:\Coding\diabetic-retinopathy\data\colored_images\Proliferate_DR\fce93caa4758.png",Diabetic Retinopathy,Proliferate_DR,Diabetic Retinopathy,0.9966
+"D:\Coding\diabetic-retinopathy\data\colored_images\Mild\58ccba7eec9c.png",Diabetic Retinopathy,Mild,Diabetic Retinopathy,1.0000
+"D:\Coding\diabetic-retinopathy\data\colored_images\No_DR\5a0fe0ee4301.png",No Diabetic Retinopathy,No_DR,No Diabetic Retinopathy,0.4170
+"D:\Coding\diabetic-retinopathy\data\colored_images\Mild\cfd1bd0fcbb4.png",Diabetic Retinopathy,Mild,Diabetic Retinopathy,0.9494
+"D:\Coding\diabetic-retinopathy\data\colored_images\Moderate\ee02294cc3d9.png",Diabetic Retinopathy,Moderate,Diabetic Retinopathy,1.0000
+"D:\Coding\diabetic-retinopathy\data\colored_images\Moderate\26453eb7e989.png",Diabetic Retinopathy,Moderate,Diabetic Retinopathy,1.0000
+"D:\Coding\diabetic-retinopathy\data\colored_images\Mild\7005be54cab1.png",Diabetic Retinopathy,Mild,Diabetic Retinopathy,0.9999
+"D:\Coding\diabetic-retinopathy\data\colored_images\No_DR\184a185e7447.png",No Diabetic Retinopathy,No_DR,No Diabetic Retinopathy,0.0004
+"D:\Coding\diabetic-retinopathy\data\colored_images\Moderate\a3b2e93d058b.png",Diabetic Retinopathy,Moderate,Diabetic Retinopathy,0.9997
+"D:\Coding\diabetic-retinopathy\data\colored_images\No_DR\830e297965a1.png",No Diabetic Retinopathy,No_DR,No Diabetic Retinopathy,0.0000
+"D:\Coding\diabetic-retinopathy\data\colored_images\No_DR\e42d9a94a66d.png",No Diabetic Retinopathy,No_DR,Diabetic Retinopathy,0.5706
+"D:\Coding\diabetic-retinopathy\data\colored_images\Moderate\49419f8d5cb4.png",Diabetic Retinopathy,Moderate,Diabetic Retinopathy,1.0000

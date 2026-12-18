@@ -1,0 +1,11 @@
+image_path,actual_binary,actual_stage
+sample_test_images/No_DR_6fe67fd7f5d1.png,No Diabetic Retinopathy,No_DR
+sample_test_images/No_DR_ef8c39eb9157.png,No Diabetic Retinopathy,No_DR
+sample_test_images/Mild_eba3acc42197.png,Diabetic Retinopathy,Mild
+sample_test_images/Mild_259d30f693b6.png,Diabetic Retinopathy,Mild
+sample_test_images/Moderate_44855f666225.png,Diabetic Retinopathy,Moderate
+sample_test_images/Moderate_1594ca6c30d3.png,Diabetic Retinopathy,Moderate
+sample_test_images/Severe_7b29e3783919.png,Diabetic Retinopathy,Severe
+sample_test_images/Severe_51da6aebba8f.png,Diabetic Retinopathy,Severe
+sample_test_images/Proliferate_DR_61bbc11fe503.png,Diabetic Retinopathy,Proliferate_DR
+sample_test_images/Proliferate_DR_034cb07a550f.png,Diabetic Retinopathy,Proliferate_DR
