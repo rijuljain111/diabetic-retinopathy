@@ -1,31 +1,26 @@
 [project]
 name = "diabetic-retinopathy"
 version = "0.1.0"
-description = "Add your description here"
-authors = [
-    { name = "rijuljain111", email = "rijuljain111@gmail.com" }
-]
-requires-python = ">=3.14"
+description = "RetinaScan AI - Diabetic Retinopathy Screening (ONNX + FastAPI)"
+requires-python = ">=3.12"
 dependencies = [
-    "fastapi>=0.168.3",
+    "fastapi>=0.115.0",
+    "numpy>=2.0.0",
+    "onnxruntime>=1.20.0",
+    "pillow>=11.0.0",
+    "python-multipart>=0.0.12",
+]
+
+[dependency-groups]
+train = [
+    "joblib>=1.6.0",
     "kaggle>=2.2.5",
-    "numpy>=2.5.5",
     "onnx>=1.23.2",
-    "onnxruntime>=1.32.0",
     "onnxscript>=0.7.2",
     "pandas>=3.1.2",
-    "pillow>=13.0.0",
-    "python-multipart>=0.0.36",
     "scikit-learn>=1.10.0",
     "six>=1.17.0",
     "torch>=2.16.0",
     "torchvision>=0.29.2",
-    "uvicorn>=0.58.0",
+    "tqdm>=4.70.2",
 ]
-
-[project.scripts]
-diabetic-retinopathy = "diabetic_retinopathy:main"
-
-[build-system]
-requires = ["uv_build>=0.13.17,<0.14.0"]
-build-backend = "uv_build"
