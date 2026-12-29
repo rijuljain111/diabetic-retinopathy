@@ -15,7 +15,7 @@
 ## Machine Learning Theory & Pipeline
 
 ### 1. Dataset & Stratified Split
-Trained and evaluated on the `diabetic-retinopathy-224x224-2019-data` fundus image dataset (**3,662 images** across 5 clinical severity stages):
+Trained and evaluated on the `sovitrath/diabetic-retinopathy-224x224-2019-data` pre-resized release of the **APTOS 2019 Blindness Detection** fundus image dataset (**3,662 images** across 5 clinical severity stages):
 
 | Stage | Total Images | Binary Class | Unseen 20% Test |
 | --- | --- | --- | --- |
@@ -113,6 +113,27 @@ uv run python export_onnx.py
 ```
 
 **Environment Variables:** None required.
+
+---
+
+## Data Source & Attribution
+
+The training and evaluation fundus photographs originate from the **APTOS 2019 Blindness Detection** dataset hosted on Kaggle by **Aravind Eye Hospital** and the **Asia Pacific Tele-Ophthalmology Society (APTOS)**, accessed via the pre-resized 224×224 mirror (`sovitrath/diabetic-retinopathy-224x224-2019-data`).
+
+- **Original Competition & Dataset:** [APTOS 2019 Blindness Detection (Kaggle)](https://www.kaggle.com/competitions/aptos2019-blindness-detection)
+- **Resized 224×224 Package:** `sovitrath/diabetic-retinopathy-224x224-2019-data`
+
+> Asia Pacific Tele-Ophthalmology Society, & Aravind Eye Hospital. (2019). *APTOS 2019 Blindness Detection* [Data set]. Kaggle. https://www.kaggle.com/competitions/aptos2019-blindness-detection
+
+```bibtex
+@misc{aptos2019blindness,
+  author = {Aravind Eye Hospital and Asia Pacific Tele-Ophthalmology Society},
+  title = {APTOS 2019 Blindness Detection},
+  year = {2019},
+  howpublished = {\url{https://www.kaggle.com/competitions/aptos2019-blindness-detection}},
+  note = {Kaggle competition}
+}
+```
 
 ---
 
